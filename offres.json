@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:14+00:00",
+  "updated": "2026-11-29T13:19+00:00",
   "offers": [
     {
       "name": "Pc Portable 16 Pouces i7 8750H 6C/12T 16Go 512Go Ssd Uhd 630 Wifi 5 Hdmi Windows 11 Pro Ordinateur Performant Gris MICREAR",
@@ -2396,34 +2396,27 @@
         "AZERTY",
         "USB"
       ]
-    }
-  ],
-  "usage": {
-    "month": "2026-11",
-    "count": 21
-  },
-  "last_attempt": "2026-11-29T01:14:52.730736+00:00",
-  "diagnostics": [
-    {
-      "name": "Dell Latitude 5430 14\" i7 Gen 12 16Go RAM 512Go SSD ...",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
     },
     {
-      "name": "Dell latitude 5430 rugged en vente",
-      "category": "piste",
+      "name": "PC portable 14 pouces",
+      "seller": "Darty",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "PC portable 14 pouces PC portable. Hp OmniBook 3 14-hy0032nfx 14\" 2K AMD Ryzen™ 5 16 Go RAM 512 Go SSD Gris fer. Black Friday 35%. 899,99 €. 579,99 € *. Prix le plus bas sur 30j. {} []",
+      "verified": false,
+      "url": "https://www.darty.com/nav/achat/informatique/ordinateur_portable/portable/filtre_tranche__14_pouces__369021D14.0F14.9.html",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
       "reasons": [
+        "Marque non retenue",
         "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
+        "CPU exact",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
         "Windows 11",
@@ -2433,12 +2426,139 @@
       ]
     },
     {
-      "name": "Latitude 5430 Rugged | Dell France",
+      "name": "PC portable 16 go RAM - Achat en ligne",
+      "seller": "Darty",
+      "price": 381.0,
+      "size": 15.6,
+      "condition": "Reconditionné",
+      "specs": "PC portable 16 go RAM - Achat en ligne PC portable Vanwin Ordinateur portable Gamer 15.6\" AMD Ryzen 7 5825U 16 Go RAM 512 ... 512 Go SSD - 14\" 1920 x 1080 (Full HD). 381 €. État : Reconditionné - ... {} []",
+      "verified": false,
+      "url": "https://m.darty.com/m/achat/informatique/ordinateur_portable/portable/filtre_25__16go_ram__160000368921.html",
+      "history": [
+        {
+          "date": "2026-11-29T13:19+00:00",
+          "price": 381.0
+        }
+      ],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Taille écran ambiguë",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Intel Celeron 3855U 16 Go RAM 512 Go SSD Argent",
+      "seller": "Darty",
+      "price": 0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Intel Celeron 3855U 16 Go RAM 512 Go SSD Argent Les points forts : Format ultrafin de 15 mm et poids léger de 1,4 kg; 16 Go de RAM et SSD de 512 Go; Deux ports USB 3.0, mini HDMI et lecteur de carte TF ... {} []",
+      "verified": false,
+      "url": "https://www.darty.com/nav/achat/ref/MC355458581.html",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY"
+      ]
+    },
+    {
+      "name": "PC portable GENERIQUE PC Portable Dell stockage 512 Go X ...",
+      "seller": "Darty",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "PC portable GENERIQUE PC Portable Dell stockage 512 Go X ... PC portable GENERIQUE PC Portable Dell stockage 512 Go X RAM 16 Go Intel core i5 14 pouces ... Expédition depuis la France sous 3 jours ouvrés avec numéro de ... {} []",
+      "verified": false,
+      "url": "https://www.darty.com/nav/achat/ref/MC353906185.html",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "piste",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Hp Ordinateur portable 14-ep1006nf 14 Full HD Intel Core ...",
+      "seller": "Darty",
+      "price": 0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Hp Ordinateur portable 14-ep1006nf 14 Full HD Intel Core ... Wi‑Fi 6 (802.11ax) et Bluetooth 5.4 + 1 port HDMI; Processeur Intel Core 5 120U pour un multitâche fluide au quotidien; 16 Go de RAM DDR4 et SSD NVMe 512 Go. {} []",
+      "verified": false,
+      "url": "https://www.darty.com/nav/achat/ref/MC353847870.html",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Performances CPU à confirmer",
         "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Lenovo Ordinateur Portable ThinkPad X1 Yoga G4 14'' Intel Core ...",
+      "seller": "Darty",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Lenovo Ordinateur Portable ThinkPad X1 Yoga G4 14'' Intel Core ... Capacité de stockage : 256 Go; Taille de l'écran (pouces) : 14 \"; Modèle du processeur : Intel Core i5. Voir toutes les caractéristiques. Composez votre pack. {} []",
+      "verified": false,
+      "url": "https://www.darty.com/nav/achat/ref/MC356143994.html",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
         "RAM 16 Go",
         "SSD 512 Go",
         "État exact à vérifier",
@@ -2450,7 +2570,20 @@
       ]
     },
     {
-      "name": "Dell Latitude 5430 AZERTY",
+      "name": "PC portable Lenovo ThinkPad T14 GEN 1 14\" Full HD Intel ...",
+      "seller": "Darty",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "PC portable Lenovo ThinkPad T14 GEN 1 14\" Full HD Intel ... PC portable Lenovo ThinkPad T14 GEN 1 14\" Full HD Intel® Core™ i5 16 Go RAM 512 Go SSD Noir Reconditionné Premium · Ecran 14\" (35,6 cm) Full HD, 1920 x 1080 ... {} []",
+      "verified": false,
+      "url": "https://www.darty.com/nav/achat/informatique/ordinateur_portable/portable/lenovo_tpt14i51016gb512prec.html",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "piste",
       "reasons": [
         "Prix inconnu",
@@ -2459,30 +2592,28 @@
         "Livraison et stock à confirmer",
         "Windows 11",
         "IPS",
-        "USB"
-      ]
-    },
-    {
-      "name": "🟨 Dell Latitude 5430 🟨 Prix : 63 000 DA Processeur : Intel ...",
-      "category": "archive",
-      "reasons": [
-        "SSD insuffisant",
-        "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
-        "Taille écran",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
         "AZERTY",
         "USB"
       ]
     },
     {
-      "name": "Dell Latitude 5430 - Intel Core i7 1265U / 1.8 GHz",
-      "category": "piste",
+      "name": "Laptop 14-ep0043nf 14 FHD Intel Core i7 1255U RAM 16 ...",
+      "seller": "SAV Darty",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Laptop 14-ep0043nf 14 FHD Intel Core i7 1255U RAM 16 ... \"Laptop 14-ep0043nf 14\"\" FHD Intel Core i7 1255U RAM 16 Go DDR4 512 Go SSD · PC portable · HP. -. 374 ... {} []",
+      "verified": false,
+      "url": "https://sav.darty.com/forum/HP/-LAPTOP-14-EP0043NF-14---FHD-INTEL-CORE-I7-1255U-RAM-16-GO-DDR4-512-GO-SSD-/608867/articles",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
       "reasons": [
+        "Marque non retenue",
         "Prix inconnu",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
@@ -2493,13 +2624,25 @@
       ]
     },
     {
-      "name": "Dell Latitude 5430 - I5-GEN12 - 16Go - 256Go SSD",
+      "name": "AMD Ryzen 7 16 Go RAM 512 Go SSD Noir",
+      "seller": "Darty",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "AMD Ryzen 7 16 Go RAM 512 Go SSD Noir PC portable Msi Ordinateur portable Modern 14\" AMD Ryzen 7 16 Go RAM 512 Go SSD Noir - Taille de l'écran (pouces) : 14 \" {} []",
+      "verified": false,
+      "url": "https://www.darty.com/nav/achat/ref/MC355559756.html",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "archive",
       "reasons": [
-        "SSD insuffisant",
+        "Marque non retenue",
+        "Prix inconnu",
         "CPU exact",
-        "Taille écran",
-        "SSD 512 Go",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
         "Windows 11",
@@ -2509,11 +2652,24 @@
       ]
     },
     {
-      "name": "Dell Latitude 5430 Rugged 14\" tactile Core i7-1185G7 1 ...",
-      "category": "piste",
+      "name": "LAPTOP 14-EP0043NF 14 FHD INTEL CORE I7 1255U ...",
+      "seller": "SAV Darty",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "LAPTOP 14-EP0043NF 14 FHD INTEL CORE I7 1255U ... \"LAPTOP 14-EP0043NF 14\"\" FHD INTEL CORE I7 1255U RAM 16 GO DDR4 512 GO SSD · PC portable · HP. -. 0 ... {} []",
+      "verified": false,
+      "url": "https://sav.darty.com/forum/HP/-LAPTOP-14-EP0043NF-14---FHD-INTEL-CORE-I7-1255U-RAM-16-GO-DDR4-512-GO-SSD-/608976/articles",
+      "history": [],
+      "seen": "2026-11-29T13:19:44.839862+00:00",
+      "first_seen": "2026-11-29T13:19:44.839862+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
       "reasons": [
+        "Marque non retenue",
         "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
         "Windows 11",
@@ -2521,11 +2677,164 @@
         "AZERTY",
         "USB"
       ]
-    },
+    }
+  ],
+  "usage": {
+    "month": "2026-11",
+    "count": 23
+  },
+  "last_attempt": "2026-11-29T13:19:44.839862+00:00",
+  "diagnostics": [
     {
-      "engine": "google",
-      "query": "site:pcportableoccasion.com 16 Go 512 Go 14 pouces",
+      "engine": "google_shopping",
+      "query": "site:fnac.com ordinateur portable 14 16 Go 512 Go",
       "error": "ValueError"
+    },
+    {
+      "name": "PC portable 14 pouces",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable 16 go RAM - Achat en ligne",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Taille écran ambiguë",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Intel Celeron 3855U 16 Go RAM 512 Go SSD Argent",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY"
+      ]
+    },
+    {
+      "name": "PC portable GENERIQUE PC Portable Dell stockage 512 Go X ...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Hp Ordinateur portable 14-ep1006nf 14 Full HD Intel Core ...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Lenovo Ordinateur Portable ThinkPad X1 Yoga G4 14'' Intel Core ...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable Lenovo ThinkPad T14 GEN 1 14\" Full HD Intel ...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Laptop 14-ep0043nf 14 FHD Intel Core i7 1255U RAM 16 ...",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "AMD Ryzen 7 16 Go RAM 512 Go SSD Noir",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "LAPTOP 14-EP0043NF 14 FHD INTEL CORE I7 1255U ...",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
     }
   ],
   "status": "partiel"
