@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:51+00:00",
+  "updated": "2026-11-29T01:14+00:00",
   "offers": [
     {
       "name": "Pc Portable 16 Pouces i7 8750H 6C/12T 16Go 512Go Ssd Uhd 630 Wifi 5 Hdmi Windows 11 Pro Ordinateur Performant Gris MICREAR",
@@ -2169,73 +2169,243 @@
         "AZERTY",
         "USB"
       ]
+    },
+    {
+      "name": "Dell Latitude 5430 14\" i7 Gen 12 16Go RAM 512Go SSD ...",
+      "seller": "Kiatoo",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Dell Latitude 5430 14\" i7 Gen 12 16Go RAM 512Go SSD ... Dell Latitude 5430 14\" i7 Gen 12 16Go RAM 512Go SSD Windows 11 ; Très bon état 709,00 € ; ⭐ Premium - Garantie 3 ans incluse 809,00 € ; Marque. Dell ; Gamme. {'bottom': {'detected_extensions': {'price': 62900, 'currency': '€', 'retours_sous_jour_s': 14}, 'extensions': ['629,00 €', 'En stock', 'Livraison gratuite', 'Retours sous 14 jour(s)']}} []",
+      "verified": false,
+      "url": "https://www.kiatoo.com/pc-portables/ultrabooks/83643-dell-latitude-5430-core-i7-gen-12-16go-ram-512go-ssd-windows-11.html?srsltid=AY6E9617pxHH6u8fvvCePYEDOwRVgIEXlqnNe1nqgl6tI38oIQvfCm8a",
+      "history": [],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "https://serpapi.com/searches/6b0b7c8c236d4c08baf4ac96/images/kjrRxnmmo2rQSRcVKUSb0Xo1a2rQDHNiAjlCtXy8MEg.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell latitude 5430 rugged en vente",
+      "seller": "eBay",
+      "price": 0,
+      "size": 13.9,
+      "condition": "À confirmer",
+      "specs": "Dell latitude 5430 rugged en vente Dell Latitude 5430 Rugged 13.9\" FHD i7-1185G7 16GB 512GB SSD Win 11 Pro Notebook · 1 044,99 EUR · +15,00 EUR de livraison. de Allemagne. Retours gratuits ; Dell ... {} []",
+      "verified": false,
+      "url": "https://www.befr.ebay.be/sch/i.html?_nkw=dell+latitude+5430+rugged&_sop=12&_pgn=2",
+      "history": [],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Latitude 5430 Rugged | Dell France",
+      "seller": "Dell",
+      "price": 0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Latitude 5430 Rugged | Dell France Ordinateur portable semi-renforcé 14\\\" léger, puissant et équipé d'une plus grande autonomie, d'une connectivité 5G et de processeurs allant jusqu'à Intel® ... {} []",
+      "verified": false,
+      "url": "https://www.dell.com/fr-fr/shop/cty/spd/latitude-14-5430-laptop",
+      "history": [],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 AZERTY",
+      "seller": "Cdiscount",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "Dell Latitude 5430 AZERTY Dell Latitude 5420 14\" Core i5 2.6 GHz - SSD 512 Go - 16 Go AZERTY - Français. 5 / 5. 1 avis. Reconditionné - Etat correct. OFFERT : 1 an de McAfee Total ... {} []",
+      "verified": false,
+      "url": "https://www.cdiscount.com/informatique/r-dell+latitude+5430+azerty.html",
+      "history": [],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "🟨 Dell Latitude 5430 🟨 Prix : 63 000 DA Processeur : Intel ...",
+      "seller": "Instagram · tbs_tech.store",
+      "price": 0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "🟨 Dell Latitude 5430 🟨 Prix : 63 000 DA Processeur : Intel ... Dell Latitude 5430 Prix : 63 000 DA Processeur : Intel Core i7-1265U RAM : 16 Go DDR4 3200 MT/s Stockage : 256 Go SSD Carte ... {} []",
+      "verified": false,
+      "url": "https://www.instagram.com/reel/DblxERfu2zL/",
+      "history": [],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "https://serpapi.com/searches/6b0b7c8c236d4c08baf4ac96/images/kjrRxnmmo2rQSRcVKUSb0az2Ooez_jur_hY9aKyNh98.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "SSD insuffisant",
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 - Intel Core i7 1265U / 1.8 GHz",
+      "seller": "Amazon",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Dell Latitude 5430 - Intel Core i7 1265U / 1.8 GHz Dell Latitude 5430 - Intel Core i7 1265U / 1.8 GHz. Intel Iris Xe Graphics - 16 GB RAM - 512 GB SSD NVMe, Class 35 - 14\" 1920 x 1080 ・ 3200 Modèle du CPU Core ... {} []",
+      "verified": false,
+      "url": "https://www.amazon.fr/Dell-Latitude-5430-Enterprise-Graphics/dp/B0BZ8JPRZT",
+      "history": [],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "https://serpapi.com/searches/6b0b7c8c236d4c08baf4ac96/images/kjrRxnmmo2rQSRcVKUSb0Yc5kPHwIgeRTJTW_yaJsME.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 - I5-GEN12 - 16Go - 256Go SSD",
+      "seller": "LDLC",
+      "price": 417.05,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Dell Latitude 5430 - I5-GEN12 - 16Go - 256Go SSD Le Dell Latitude 5430 réunit une puce Intel Core i5, 16 Go de mémoire et un stockage SSD pour une utilisation professionnelle mobile et le multitâche. {'bottom': {'detected_extensions': {'price': 41705, 'currency': '€'}, 'extensions': ['417,05 €', 'En stock']}} []",
+      "verified": false,
+      "url": "https://www.ldlc.com/fiche/PB00719346.html",
+      "history": [
+        {
+          "date": "2026-11-29T01:14+00:00",
+          "price": 417.05
+        }
+      ],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "https://serpapi.com/searches/6b0b7c8c236d4c08baf4ac96/images/kjrRxnmmo2rQSRcVKUSb0XCvsdazgATzkbc65Bu2x4k.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "SSD insuffisant",
+        "CPU exact",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 Rugged 14\" tactile Core i7-1185G7 1 ...",
+      "seller": "PcPourTous.org",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Dell Latitude 5430 Rugged 14\" tactile Core i7-1185G7 1 ... Propulsé par un Core i7-1185G7, 16 Go de RAM, puce Iris Xe et un SSD NVMe de 1 To, il assure une réactivité sans faille. Sa connectique complète (Thunderbolt 4, ... {'bottom': {'detected_extensions': {'price': 1, 'currency': '€', '€_de_livraison': 16}, 'extensions': ['1 999,00 €', 'En stock', '16 € de livraison']}} []",
+      "verified": false,
+      "url": "https://www.pcpourtous.org/produit/dell-latitude-5430-rugged-14-tactile-core-i7-1185g7-1-to-ssd-16-go-4g-2/",
+      "history": [],
+      "seen": "2026-11-29T01:14:52.730736+00:00",
+      "first_seen": "2026-11-29T01:14:52.730736+00:00",
+      "image": "https://serpapi.com/searches/6b0b7c8c236d4c08baf4ac96/images/kjrRxnmmo2rQSRcVKUSb0fWfGsNmVwmd_iyFYgVaOBk.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
     }
   ],
   "usage": {
     "month": "2026-11",
-    "count": 19
+    "count": 21
   },
-  "last_attempt": "2026-11-28T16:51:19.982271+00:00",
+  "last_attempt": "2026-11-29T01:14:52.730736+00:00",
   "diagnostics": [
     {
-      "name": "Lenovo ThinkPad T14s Gen 2 i5-1135G7 16Go 512Go ...",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "USB"
-      ]
-    },
-    {
-      "name": "Thinkpad t14 gen2",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "USB"
-      ]
-    },
-    {
-      "name": "Ordinateur Portable Lenovo ThinkPad T14s Gen 2 14' ...",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Lenovo ThinkPad T14s Gen2 14\" GHz",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Lenovo ThinkPad T14s Gen2 14\" Core i5 2.6 GHz",
+      "name": "Dell Latitude 5430 14\" i7 Gen 12 16Go RAM 512Go SSD ...",
       "category": "piste",
       "reasons": [
         "Prix inconnu",
@@ -2243,6 +2413,19 @@
         "CPU exact",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell latitude 5430 rugged en vente",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
         "Windows 11",
         "IPS",
         "AZERTY",
@@ -2250,7 +2433,24 @@
       ]
     },
     {
-      "name": "Lenovo ThinkPad T14 Gen 2 (Intel) Ordinateur Portable 35 ...",
+      "name": "Latitude 5430 Rugged | Dell France",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 AZERTY",
       "category": "piste",
       "reasons": [
         "Prix inconnu",
@@ -2259,186 +2459,17 @@
         "Livraison et stock à confirmer",
         "Windows 11",
         "IPS",
-        "AZERTY",
         "USB"
       ]
     },
     {
-      "name": "Lenovo ThinkPad T14s Gen 2 - i5 Gen 11 - 16 Go - SSD 2 To",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "AZERTY"
-      ]
-    },
-    {
-      "name": "Test du Lenovo ThinkPad T14s G2 Intel : très bon PC ...",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP ProBook 440 G8",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP ProBook 440 G8 14\" Core i7 2.8 GHz - SSD 512 Go - 16 Go QWERTY - Italien",
-      "category": "archive",
-      "reasons": [
-        "Clavier non AZERTY",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP ProBook 440 G8 | i5-1135G7 | 14\" | 16 GB | 512 GB SSD | Win 11 Pro | PT",
-      "category": "prometteuse",
-      "reasons": [
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 840 G8",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP ProBook 450 G8",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "PC Portable HP 14 pouces EliteBook 840 G8 RAM 16 Go stockage 512 Go - PC portable",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP ProBook 440 G9",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP 13,3\" Touch Full HD",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 440 G8 – Core i5 11ème gen – 16 Go – 256 Go SSD – Full HD – Windows 11 Pro – Garantie 1 an – Retrait Paris 10",
+      "name": "🟨 Dell Latitude 5430 🟨 Prix : 63 000 DA Processeur : Intel ...",
       "category": "archive",
       "reasons": [
         "SSD insuffisant",
+        "Prix inconnu",
         "Fiabilité vendeur à vérifier",
-        "CPU exact",
         "Taille écran",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP ProBook x360 435 G8",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
         "SSD 512 Go",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
@@ -2447,7 +2478,55 @@
         "AZERTY",
         "USB"
       ]
+    },
+    {
+      "name": "Dell Latitude 5430 - Intel Core i7 1265U / 1.8 GHz",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 - I5-GEN12 - 16Go - 256Go SSD",
+      "category": "archive",
+      "reasons": [
+        "SSD insuffisant",
+        "CPU exact",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 Rugged 14\" tactile Core i7-1185G7 1 ...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "engine": "google",
+      "query": "site:pcportableoccasion.com 16 Go 512 Go 14 pouces",
+      "error": "ValueError"
     }
   ],
-  "status": "ok"
+  "status": "partiel"
 }
