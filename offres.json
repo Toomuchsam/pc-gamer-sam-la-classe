@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:19+00:00",
+  "updated": "2026-11-29T22:40+00:00",
   "offers": [
     {
       "name": "Pc Portable 16 Pouces i7 8750H 6C/12T 16Go 512Go Ssd Uhd 630 Wifi 5 Hdmi Windows 11 Pro Ordinateur Performant Gris MICREAR",
@@ -27,7 +27,8 @@
         "Livraison et stock à confirmer",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -58,7 +59,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -78,7 +80,7 @@
         }
       ],
       "seen": "2026-11-26T18:05:34.249817+00:00",
-      "category": "prometteuse",
+      "category": "archive",
       "reasons": [
         "Performances CPU à confirmer",
         "Taille écran",
@@ -87,7 +89,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -118,7 +121,8 @@
         "Livraison et stock à confirmer",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -149,7 +153,8 @@
         "Livraison et stock à confirmer",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -178,7 +183,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -203,7 +209,8 @@
         "État exact à vérifier",
         "Livraison et stock à confirmer",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -221,7 +228,7 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
@@ -232,7 +239,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -259,7 +267,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -290,7 +299,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -308,7 +318,7 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -317,7 +327,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -335,7 +346,7 @@
       "image": "https://serpapi.com/searches/6b08a1d84814e5905c96d1d7/images/EXpG-x56d-dkeHmlOql3RWoA4X9ui8ThoDpGBBxgBA0.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -346,7 +357,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -364,7 +376,7 @@
       "image": "https://serpapi.com/searches/6b08a1d84814e5905c96d1d7/images/EXpG-x56d-dkeHmlOql3RYB_-x0nAcbQxEYXQ3s0lPE.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
@@ -372,7 +384,8 @@
         "Livraison et stock à confirmer",
         "Windows 11",
         "IPS",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -390,7 +403,7 @@
       "image": "https://serpapi.com/searches/6b08a1d84814e5905c96d1d7/images/EXpG-x56d-dkeHmlOql3RX9QKGs1Y1l_oPFWNEfvY84.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -399,7 +412,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -417,7 +431,7 @@
       "image": "https://serpapi.com/searches/6b08a1d84814e5905c96d1d7/images/EXpG-x56d-dkeHmlOql3RXr-7r4KIFKbvWAbuHWkYTg.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -427,7 +441,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -445,7 +460,7 @@
       "image": "https://serpapi.com/searches/6b08a1d84814e5905c96d1d7/images/EXpG-x56d-dkeHmlOql3RRhQDt-J5wdgtkr9cczpMBY.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "État exact à vérifier",
@@ -453,7 +468,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -471,7 +487,7 @@
       "image": "https://serpapi.com/searches/6b08a1d9602a0ce88300d57c/images/tYpx4oCFu4aMlEe5dGt6OFMR8BxySfV-5XuYq08zY6k.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -479,7 +495,8 @@
         "Livraison et stock à confirmer",
         "Windows 11",
         "IPS",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -497,7 +514,7 @@
       "image": "https://serpapi.com/searches/6b08a1d9602a0ce88300d57c/images/tYpx4oCFu4aMlEe5dGt6OCsMcYj7K730oUYmJ5oH_7w.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -507,7 +524,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -525,7 +543,7 @@
       "image": "https://serpapi.com/searches/6b08a1d9602a0ce88300d57c/images/tYpx4oCFu4aMlEe5dGt6OKjLQpCBLT8AhlA4DgBq1qs.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Taille écran",
@@ -534,7 +552,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -552,7 +571,7 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
@@ -564,7 +583,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -582,7 +602,7 @@
       "image": "https://serpapi.com/searches/6b08a1d9602a0ce88300d57c/images/tYpx4oCFu4aMlEe5dGt6OEmJ4n57UBfsN1FzFsDWpuM.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
@@ -590,7 +610,8 @@
         "Livraison et stock à confirmer",
         "Windows 11",
         "IPS",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -608,7 +629,7 @@
       "image": "https://serpapi.com/searches/6b08a1d9602a0ce88300d57c/images/tYpx4oCFu4aMlEe5dGt6OCjgvSyjSvMY37WTxso8Te4.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
@@ -617,7 +638,8 @@
         "Livraison et stock à confirmer",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -635,7 +657,7 @@
       "image": "https://serpapi.com/searches/6b08a1d9602a0ce88300d57c/images/tYpx4oCFu4aMlEe5dGt6OKoA9TvxpIddMC9K2H6jRR0.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -645,7 +667,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -663,7 +686,7 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -674,7 +697,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -2677,97 +2701,26 @@
         "AZERTY",
         "USB"
       ]
-    }
-  ],
-  "usage": {
-    "month": "2026-11",
-    "count": 23
-  },
-  "last_attempt": "2026-11-29T13:19:44.839862+00:00",
-  "diagnostics": [
-    {
-      "engine": "google_shopping",
-      "query": "site:fnac.com ordinateur portable 14 16 Go 512 Go",
-      "error": "ValueError"
     },
     {
-      "name": "PC portable 14 pouces",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Prix inconnu",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "PC portable 16 go RAM - Achat en ligne",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Taille écran ambiguë",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Intel Celeron 3855U 16 Go RAM 512 Go SSD Argent",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Prix inconnu",
-        "Performances CPU à confirmer",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY"
-      ]
-    },
-    {
-      "name": "PC portable GENERIQUE PC Portable Dell stockage 512 Go X ...",
+      "name": "Ordinateur Portable Asus 90NX0861-M00XZ0 14\" intel core ...",
+      "seller": "srvinformatique.fr",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Ordinateur Portable Asus 90NX0861-M00XZ0 14\" intel core ... Aucune information n'est disponible pour cette page. {} []",
+      "verified": false,
+      "url": "https://srvinformatique.fr/collections/notebooks/products/ordinateur-portable-asus-90nx0861-m00xz0-14-intel-core-ultra-5-16-gb-ram-512-gb-ssd-espagnol-qwerty",
+      "history": [],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "piste",
       "reasons": [
         "Prix inconnu",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Hp Ordinateur portable 14-ep1006nf 14 Full HD Intel Core ...",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "Performances CPU à confirmer",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Lenovo Ordinateur Portable ThinkPad X1 Yoga G4 14'' Intel Core ...",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
         "CPU exact",
         "RAM 16 Go",
         "SSD 512 Go",
@@ -2780,10 +2733,220 @@
       ]
     },
     {
-      "name": "PC portable Lenovo ThinkPad T14 GEN 1 14\" Full HD Intel ...",
+      "name": "https://www.galaxus.fr/fr/explore/alternatives-wit...",
+      "seller": "galaxus.fr",
+      "price": 0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "https://www.galaxus.fr/fr/explore/alternatives-wit... Aucune information n'est disponible pour cette page. {} []",
+      "verified": false,
+      "url": "https://www.galaxus.fr/fr/explore/alternatives-with-good-availability/asus-expertbook-p3-14-i5-13420h-16-512-p3405cva-ly0045x-w11p-14-512-go-16-go-de-intel-core-i5-13420h-60005013",
+      "history": [],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "https://www.bol.com/be/fr/vaak-samen-gekocht/hp-14...",
+      "seller": "bol.com",
+      "price": 0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "https://www.bol.com/be/fr/vaak-samen-gekocht/hp-14... Aucune information n'est disponible pour cette page. {} []",
+      "verified": false,
+      "url": "https://www.bol.com/be/fr/vaak-samen-gekocht/hp-14-ep1753nb-ordinateur-portable-14-pouces-azerty/9300000238313429/",
+      "history": [],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "piste",
       "reasons": [
         "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Darty : 21% de réduction sur le pack PC portable Asus 14\"",
+      "seller": "Le Parisien",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Darty : 21% de réduction sur le pack PC portable Asus 14\" Ce PC portable Asus possède un grand écran LED Full HD de 14 pouces, dont la diagonale mesure 35,5 cm environ. Avec un poids de 1,3 kg pour ... {} []",
+      "verified": false,
+      "url": "https://www.leparisien.fr/guide-shopping/high-tech/informatique/darty-21-de-reduction-sur-le-pack-pc-portable-asus-14-18-03-2021-8427565.php",
+      "history": [],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Pc portable asus 14",
+      "seller": "leDénicheur",
+      "price": 447.99,
+      "size": 15.6,
+      "condition": "À confirmer",
+      "specs": "Pc portable asus 14 ... 16 Go RAM 512 Go SSD. 16 Go, 15.6 pouces. Dès. 447,99 €. Comparer les prix. Samsung Galaxy Book4 Pro NP940XGK-KG3FR 14\" Core Ultra 5 125H 16 Go RAM 512 Go SSD. {} []",
+      "verified": false,
+      "url": "https://ledenicheur.fr/s/pc-portable-asus-14/",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 447.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "Taille écran ambiguë",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus ExpertBook A7 14\" Ryzen AI 7 16Go 512Go SSD",
+      "seller": "leDénicheur",
+      "price": 269.76,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Asus ExpertBook A7 14\" Ryzen AI 7 16Go 512Go SSD Ordinateur portable. Asus ExpertBook Ultra Copilot+ PC B9406CAA-TH0840X 14\" Core Ultra X7 358H 32Go RAM 1To SSD. Dès. 3 269,76 €. chez Mondoffice. +1 marchand. {} []",
+      "verified": false,
+      "url": "https://ledenicheur.fr/product.php?p=21441163",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 269.76
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "Performances CPU à confirmer",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "ASUS ExpertBook P5 - 14 - AMD - 16 Go RAM - 512 Go SSD",
+      "seller": "123comparer",
+      "price": 212.28,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "ASUS ExpertBook P5 - 14 - AMD - 16 Go RAM - 512 Go SSD Aujourd'hui ce produit est vendu au prix de 1 212,28 € chez pccomponentes. C'est la boutique la moins chère qui livre en France d'après notre comparateur de ... {} []",
+      "verified": false,
+      "url": "https://www.123comparer.fr/pc-portables/go5uncjsgc5depj1gy4dk.html",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 212.28
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC-portable 14-16 (page 33)",
+      "seller": "leDénicheur",
+      "price": 440.0,
+      "size": 15.6,
+      "condition": "À confirmer",
+      "specs": "PC-portable 14-16 (page 33) Thomson N15R5-16DG512 15.6\" 16 Go RAM 512 Go SSD. 440,00 € · ‌. Apple MacBook Pro 16\" (2026) (Fra) M5 Pro 18C ... {} []",
+      "verified": false,
+      "url": "https://ledenicheur.fr/c/ordinateur-portable?106039=106041&offset=1408",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 440.0
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Écran hors critères",
+        "Fiabilité vendeur à vérifier",
         "CPU exact",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
@@ -2794,11 +2957,92 @@
       ]
     },
     {
-      "name": "Laptop 14-ep0043nf 14 FHD Intel Core i7 1255U RAM 16 ...",
+      "name": "Stockage - 512GB｜PC portables Pour les jeux",
+      "seller": "ASUS",
+      "price": 949.99,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Stockage - 512GB｜PC portables Pour les jeux ASUS TUF Gaming 16 (2026) · Windows 11 Home · Jusqu'à la carte graphique NVIDIA® GeForce RTX™ 5070 pour PC portable · Processeur Intel® Core™ i7 14650HX · Jusqu'à ... {'bottom': {'detected_extensions': {'price': 94999, 'currency': '€', 'retours_sous_jour_s': 7}, 'extensions': ['949,99 €', 'Retours sous 7 jour(s)']}} []",
+      "verified": false,
+      "url": "https://www.asus.com/fr/laptops/for-gaming/all-series/filter?Spec=171394",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 949.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Marque non retenue",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Promo PC Portable 16 pouces 512 Go pas cher",
+      "seller": "Carrefour",
+      "price": 0,
+      "size": 16.0,
+      "condition": "À confirmer",
+      "specs": "Promo PC Portable 16 pouces 512 Go pas cher ... 16 Go 512 Go 16\" Noir Gris · Vendu et livré par Leasi. 1 147,00€. 1 399,99€. Lenovo Pc Portable Ideapad Slim 3 16arp10 Ryzen 7 16go Ssd 512go Windows 11 Azerty. {} []",
+      "verified": false,
+      "url": "https://www.carrefour.fr/r/informatique-bureau/ordinateurs-portables/pc-portables+disque,512-go+offres,promotion+taille,16-pouces",
+      "history": [],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "archive",
       "reasons": [
         "Marque non retenue",
+        "Écran hors critères",
         "Prix inconnu",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell latitude e5440 windows 7 i5 4gb 500gb",
+      "seller": "Cdiscount",
+      "price": 169.0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Dell latitude e5440 windows 7 i5 4gb 500gb  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:15955002579793034765,productid:6384124846836209436,headlineOfferDocid:7745438799988454049,imageDocid:4961810833648414931,gpcid:4295167531820542743,mid:576462892693759731,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 169.0
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQc-SJDY9UNXoyyQeadC1i7yAehZ1TRemHAsoVsaV5iRSrv8UiFbxq7un3nIGdKN8e5sByO-V7o_6oKyIAEzuRuNVpLH3nh7ZTFcJlwlucQxDfTn0Uu0dAz",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
         "Windows 11",
@@ -2808,11 +3052,203 @@
       ]
     },
     {
-      "name": "AMD Ryzen 7 16 Go RAM 512 Go SSD Noir",
+      "name": "Dell Latitude 3510 | i5-10210U | 15.6\" | 16 GB | 256 GB SSD | Win 11 Pro | FR",
+      "seller": "refurbed.fr",
+      "price": 448.93,
+      "size": 15.6,
+      "condition": "À confirmer",
+      "specs": "Dell Latitude 3510 | i5-10210U | 15.6\" | 16 GB | 256 GB SSD | Win 11 Pro | FR  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=productid:10649323148342773713,headlineOfferDocid:10649323148342773713,imageDocid:17337312455110222624,rds:PC_15720291708714950190|PROD_PC_15720291708714950190,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 448.93
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSIF0EC2tSkRz2qn0YeHI5_xHNA9NAKnm8V1gOeoMJv1jS5eTctP4VUdU26NsI2rdRHdk13Gai4BvVCBmTOJrYFjeLlZmh6kz5wBi-Kz6w",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "archive",
       "reasons": [
-        "Marque non retenue",
-        "Prix inconnu",
+        "Écran hors critères",
+        "SSD insuffisant",
+        "Performances CPU à confirmer",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus Zenbook",
+      "seller": "KultureGeek",
+      "price": 886.99,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Asus Zenbook  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:12856722476978520328,productid:11096116477894915625,headlineOfferDocid:13735930058013360100,imageDocid:9810747922116041808,rds:PC_3338444378803796266|PROD_PC_3338444378803796266,gpcid:3338444378803796266,mid:576462563912433839,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 886.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTSPqhyT2oiQ3W3Xuh3pAv3MAd2azVYfQZuezMNj5PcJjFF8tnjpzMFQ829TS_GZyNfnEjYQGKHfEu2dqhq5vJk6_as_PQk1ssmVThm7uN4NJqha4jnFW-MkQ",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Acer Aspire 3 A315-23-A6LJ",
+      "seller": "Darty",
+      "price": 767.24,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Acer Aspire 3 A315-23-A6LJ  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:12067886060562268731,productid:15644158031648710347,headlineOfferDocid:16942709399880411063,imageDocid:5996446266563045478,gpcid:1457688857825523264,mid:576462896411714602,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 767.24
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcStwBn5ciistnuW6Sn3Y0efClpsikQXnG9YoibzKxBznbajdMJDsyFmPasZ2yWpPQKrvhC6LxY7rQOUEgAz6aE8aAvwoyh67aCj7sOB4pq79S5DzaxIe9TCLw",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G7 Notebook PC Core i5-10310U",
+      "seller": "refurbed.fr",
+      "price": 337.99,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook 840 G7 Notebook PC Core i5-10310U  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:15078984835765412118,productid:15325894544721955401,headlineOfferDocid:6335133186312557258,imageDocid:8815975228989830670,rds:PC_11893060106631931460|PROD_PC_11893060106631931460,gpcid:11107295517091979474,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 337.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQkhOVe1hG6wTGwhBbrfr7fp9SjtKQfkrGMhBs1zQJ1tMQOMFzsPXe89-B-FM9mhFm-I-3BFJELrFNxFkrp7JLzvfQgLH20E8faA-p1pGVbyKQfIezgYjH-WQ",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Acer Aspire Go 15 Portable",
+      "seller": "Darty",
+      "price": 652.98,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Acer Aspire Go 15 Portable  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:7571978159284388420,productid:13468977280518431821,headlineOfferDocid:4407378711705105505,imageDocid:10386491737646255126,rds:PC_3821491851376286999|PROD_PC_3821491851376286999,gpcid:5551962632759406377,mid:576462918664030366,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 652.98
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTKxLHP2Qka7z9GbzLd7fCOid-5gL76XD6s0sDsgFBUBOj6q8_s0gVOXSDT7KLyynyajwwaWEVcuH6YTV1wgNguK5sQAJr5_Ci_2HdC2wPO9hml-AUXb0Rozg",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus Ordinateur portable Vivobook E1504FA-BQ5451W 15\" AMD Ryzen 5 40 16 Go RAM LPDDR5 SSD 512 Go",
+      "seller": "Boulanger",
+      "price": 799.99,
+      "size": 15.0,
+      "condition": "À confirmer",
+      "specs": "Asus Ordinateur portable Vivobook E1504FA-BQ5451W 15\" AMD Ryzen 5 40 16 Go RAM LPDDR5 SSD 512 Go  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:3128148821778175038,productid:6615774774285787126,headlineOfferDocid:12635258345732279424,imageDocid:8628686862210079803,gpcid:295332973916483542,mid:576462916516786695,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 799.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQi0PHwvy1nrSzoKB9bdWH2M7kDCeot5jBouEeyZFn3aqbRySdBp7brc_csbve6BYw0R97xaoPN5NUJ8Z-z3nV3oJ1PKRYxrzx_RaMRaUqNSm50Ydwgc3wi",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
         "CPU exact",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
@@ -2823,11 +3259,1068 @@
       ]
     },
     {
-      "name": "LAPTOP 14-EP0043NF 14 FHD INTEL CORE I7 1255U ...",
+      "name": "HP EliteBook 840 G7",
+      "seller": "refurbed.fr",
+      "price": 549.99,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook 840 G7  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:3104160491508821281,productid:18383274477521254885,headlineOfferDocid:9644886015386641867,imageDocid:4904071653006553242,rds:PC_11893060106631931460|PROD_PC_11893060106631931460,gpcid:11893060106631931460,mid:576462502628319617,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 549.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTfkyNepEGleq66Ykd28tC7zmTr0HZkMxwAIc4AFTUN5ybtDnBzvbV_xOl0RkecaCXdiEltjw3weEYBrmlyodWGCzrOzZNECgDHkvXZdZAqfz-m3lxnGKgu",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP ProBook 430 G7 Notebook 33.8 cm Touchscreen Full HD Intel Core i5 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6 Windows 10 Pro Silver",
+      "seller": "refurbed.fr",
+      "price": 449.93,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP ProBook 430 G7 Notebook 33.8 cm Touchscreen Full HD Intel Core i5 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6 Windows 10 Pro Silver  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:2149828602761459656,productid:7800994646718670243,headlineOfferDocid:13702018952020443956,imageDocid:373421441786339402,gpcid:3871999450592912910,mid:576462918870461274,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 449.93
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQWFr_zoPlCUTfmNVI9TL-vtud4Kn3sHxNhSp6kK13ErA7WRsp4tjf9gh_PhT4pWuCl7GXSUNcEo72Ruq6qpzvg3BY5p2XzHhgjC_7p4w",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "RAM insuffisante",
+        "SSD insuffisant",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable HP OmniBook 3 17-dp0049nfx 17,3\" Full HD Copilot+PC AMD Ryzen 5 16 Go RAM 512 Go SSD Gris canevas",
+      "seller": "Cdiscount",
+      "price": 549.99,
+      "size": 17.3,
+      "condition": "À confirmer",
+      "specs": "PC portable HP OmniBook 3 17-dp0049nfx 17,3\" Full HD Copilot+PC AMD Ryzen 5 16 Go RAM 512 Go SSD Gris canevas  {} ['PROMOTION']",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:1267015348449761738,productid:8667690567362766161,headlineOfferDocid:6186765790474609798,imageDocid:15989117903169290316,rds:PC_6295545063096375110|PROD_PC_6295545063096375110,gpcid:6295545063096375110,mid:576462916921960870,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 549.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRggeMKs7Pku-GkyLIrVnGFLYoWnqwuXqRcWHTP14lBwAdfn3tB_XrqqnFecgltTha5yGzME9ms9NMfnNY3uDruPSC2jFNwMLUdyNxKX3lQ9bGUqPidEKxQ",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Apple MacBook Pro M1",
+      "seller": "refurbed.fr",
+      "price": 1618.9,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Apple MacBook Pro M1  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:10660190559829084364,productid:6683390419528982909,headlineOfferDocid:9897287890375418081,imageDocid:5260700295363415587,rds:PC_11547881074061609447|PROD_PC_11547881074061609447,gpcid:11547881074061609447,mid:576462880039548164,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1618.9
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR3b2-zHEYfyBkXhmcLP9vC5Nni7ZiDG3YR1c4Qlby-pDXJvocP1vEgy5OofQ1ahOUK7AoXNL9XuLLEc3kjgEvAU2MuKEW8tOWQ7SoumWxL",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Marque non retenue",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Lenovo IdeaPad Slim 3 15IPH11 - Ordinateur Portable 15.3'' WUXGA (Intel Core Ultra 5 322, RAM 16Go, SSD 512Go, Windows 11 Home) Clavier AZERTY",
+      "seller": "Amazon.fr",
+      "price": 757.97,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Lenovo IdeaPad Slim 3 15IPH11 - Ordinateur Portable 15.3'' WUXGA (Intel Core Ultra 5 322, RAM 16Go, SSD 512Go, Windows 11 Home) Clavier AZERTY  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=productid:722396461861203982,headlineOfferDocid:722396461861203982,imageDocid:580942854222295885,rds:PC_17141335728528420994|PROD_PC_17141335728528420994,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 757.97
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcReJeG-dGWjJTqUqLnpq5t8Jco5u9xpxOocD0ApdURHIV3x7azgv0quEofV-abfWJvz8OQNQie0GtXm0rW8UQ_jFdOlKfVLeAoqLfpjO3EjcXcWfYXVzXd3",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable Hp OmniBook 3 16\" 2K Intel Core 3 8 Go RAM 512 Go SSD Argent",
+      "seller": "Cdiscount",
+      "price": 589.99,
+      "size": 16.0,
+      "condition": "À confirmer",
+      "specs": "PC portable Hp OmniBook 3 16\" 2K Intel Core 3 8 Go RAM 512 Go SSD Argent  {} ['PROMOTION']",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:6335441121997280708,productid:5689206808904178499,headlineOfferDocid:6063261545053647792,imageDocid:3545464952724717818,rds:PC_7734866349511997891|PROD_PC_7734866349511997891,gpcid:7734866349511997891,mid:576462896480489291,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 589.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR1LO3xpNtmoNb4fEGM9vS4FOGoIkuBmzEfH4XZs_g7-c27DKtUrU5V71rxJBVkJyLqJTWXKdLXZcbwKAsnmxOSK-KmhQ3uowpmcEoZrsubOLUVDNIr2wfZCQ",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "RAM insuffisante",
+        "CPU exact",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G8",
+      "seller": "refurbed.fr",
+      "price": 1086.65,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook 840 G8  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:4025491708826842520,productid:12112247869743497775,headlineOfferDocid:10580020437895909733,imageDocid:1385299699877407190,rds:PC_950888350202160980|PROD_PC_950888350202160980,gpcid:950888350202160980,mid:576462797031773360,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1086.65
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTmum6pXGkjlCm87Wu0-Erx1djgm8KoH3V5OncDy-dAyKs2fvhg_18ihMwhG2QAhLth5v0G2Y2YSaR1zKzqcOmTxlGoOIaL9LaUC1JGVHjN",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G9",
+      "seller": "refurbed.fr",
+      "price": 733.99,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook 840 G9  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:17285178432875468850,productid:2450781759335123370,headlineOfferDocid:17530321388643022194,imageDocid:13289813115758017171,rds:PC_2899348320585582382|PROD_PC_2899348320585582382,gpcid:2899348320585582382,mid:576462839612904381,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1355.6
+        },
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 733.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR6ANQL8_K6H4twEiql7xHRj1CB3F94JEAq2-RblQ4Z7fkL2hWo1Zi9heZ9f5EH6v0T_0buG5j2JP_kGEt6VqaFSbYKd1bM6ljOO8SQ1Rj1",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Acer Aspire Go 15 Portable",
+      "seller": "AlloPanasOrdi",
+      "price": 689.28,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Acer Aspire Go 15 Portable  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:7571978159284388420,productid:13468977280518431821,headlineOfferDocid:14881093643391631165,imageDocid:10386491737646255126,rds:PC_3821491851376286999|PROD_PC_3821491851376286999,gpcid:5551962632759406377,mid:576462918664030366,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 689.28
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTKxLHP2Qka7z9GbzLd7fCOid-5gL76XD6s0sDsgFBUBOj6q8_s0gVOXSDT7KLyynyajwwaWEVcuH6YTV1wgNguK5sQAJr5_Ci_2HdC2wPO9hml-AUXb0Rozg",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable Lenovo IdeaPad Slim 3 14AMN8 14\" AMD Ryzen 5 Go RAM 512 Go SSD",
+      "seller": "Fnac",
+      "price": 449.99,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "PC portable Lenovo IdeaPad Slim 3 14AMN8 14\" AMD Ryzen 5 Go RAM 512 Go SSD  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:9499164895780483365,productid:14421767801824819420,headlineOfferDocid:5707435942020770745,imageDocid:1872683979137208420,rds:PC_8658028505923748337|PROD_PC_8658028505923748337,gpcid:8893780562417716163,mid:576462576504432081,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 449.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSYjmQR7cZaxlmxrbclbSZ9vm9NZ45UDvxwTgRkBSEOQrBSBlpaRAyjA56qwwE7SS4g4BGSuc9ZSon4IhNufRFYheSCynUdTe50mso4gM0",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable ASUS ExpertBook P5 G2 16 pouces",
+      "seller": "Axion Tech",
+      "price": 1125.52,
+      "size": 16.0,
+      "condition": "À confirmer",
+      "specs": "Ordinateur portable ASUS ExpertBook P5 G2 16 pouces  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:1360738615112491754,productid:4832296325836753572,headlineOfferDocid:3370912057343368901,imageDocid:15264113164523067785,gpcid:13454001953292784608,mid:576462914951932462,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1125.52
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTbSyOkbLe5tB2gbRNv6AAdHTk-gog89oShDPNDM5ozCowIE3fjHfk5RX5pKt0ZSnkpydxlPk5gEA-A3_vGlqihFWaUKuwfoknkNpHjXaBnoWLLlesguX0maw",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "ASUS ExpertBook P1 P1403CVA-S61680X Intel Core 5 210H Ordinateur portable 35,6 cm Full HD 16 Go DDR5-SDRAM 512 Go SSD",
+      "seller": "Kaufland.fr - E-System",
+      "price": 1036.7,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "ASUS ExpertBook P1 P1403CVA-S61680X Intel Core 5 210H Ordinateur portable 35,6 cm Full HD 16 Go DDR5-SDRAM 512 Go SSD  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:3412540111139098957,productid:17374965518348666634,headlineOfferDocid:2922153470324382924,imageDocid:12368179740010152412,gpcid:1306701906628726288,mid:576462917458750446,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1036.7
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTcDdOdEqFxMWeulzuOv7MMkCUESiMChQHNeIjcMGUAj3Oyvl2fp47jBnd_dOc3docv36RltiYEbNs7JFUJl3F4XjQHCRwhnIrgLzMliuVelqrCzDhB7lkHWg",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook x360 1040 G6",
+      "seller": "refurbed.fr",
+      "price": 514.9,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook x360 1040 G6  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:10079951452113082155,productid:2874223029335057746,headlineOfferDocid:11174869960842178152,imageDocid:13142567101040430431,gpcid:7506748674119296546,mid:576462917001380023,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 514.9
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS8elcRsV6uU3Vih0K0JmjwQAMQ1sRTU-TyRgN1GemDlDbGqjMqHvjdNgvOMR2SsoOZkZlytAEqTHBR7W-y1igtyUgQf74oH9diVqBRdbM",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Pc Portable Danew 14\"dbook 143-cel/4/128go/argent",
+      "seller": "Electro Dépôt",
+      "price": 199.98,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Pc Portable Danew 14\"dbook 143-cel/4/128go/argent  {} ['En magasin']",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=productid:2570428808408536002,headlineOfferDocid:2570428808408536002,imageDocid:17176768940806204916,rds:PC_994218175525472920|PROD_PC_994218175525472920,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 199.98
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ54-JqgMTCKIMmCY7snUAqWHSs_NtHfG3l9Kans0WGfvbDVXBd9qG2dSBRXEhj7Yzi7HNgZvdwSnHBmOo-TzliiC8vXY3HGlXq-9_9TKafmA9rhvA8JLm7KA",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
       "category": "archive",
       "reasons": [
         "Marque non retenue",
-        "Prix inconnu",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable Hp EliteBook 840 G6 14\" Full HD Intel Core i5 8 Go RAM Go SSD Argent Reconditionné",
+      "seller": "refurbed.fr",
+      "price": 447.1,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "PC portable Hp EliteBook 840 G6 14\" Full HD Intel Core i5 8 Go RAM Go SSD Argent Reconditionné  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:4869558102547120609,productid:6276948211951415029,headlineOfferDocid:1285604801645898256,imageDocid:3974881680302975393,rds:PC_15989968841716995713|PROD_PC_15989968841716995713,gpcid:12328923205406688687,mid:576462918868388246,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 447.1
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS1HGkYDxbGFXi9UStLj8puVlvQEoV0p2uGyIc0VTjZRmPje9j_CJY03JSFzOdxKwoNvUaDMpuhffYuI-GrBETEP6NtSEHgL9mu-b3d14uj-o47AgYISP1c",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "RAM insuffisante",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur Portable DREAMFYRE ANL5-3500U 15 6\" FHD IPS",
+      "seller": "Amazon.fr - Seller",
+      "price": 429.99,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Ordinateur Portable DREAMFYRE ANL5-3500U 15 6\" FHD IPS  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:3931167413986749508,productid:10495960618114549471,headlineOfferDocid:4105381200858439784,imageDocid:17044498287142794956,gpcid:2748710670007880736,mid:576462915709384885,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 429.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT1aahDa_SpQRUnx0oGQg4r1FY6yo8IwXnWJB-sQ48m39vZEYodfg8mCfBVRy-rW5YGaiAca4XnsFMIWoS_ui_3QilnFrIhcxuMPZJUwe_bJ798GFgnDMQD3w",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus UX8406CA-QL027W 14\" 5.4 GHz - SSD 1 To - 16 Go AZERTY - Français",
+      "seller": "Back Market",
+      "price": 1771.0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Asus UX8406CA-QL027W 14\" 5.4 GHz - SSD 1 To - 16 Go AZERTY - Français  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=productid:18224099545166722013,headlineOfferDocid:18224099545166722013,imageDocid:6901996166330747690,rds:PC_17606860422592689741|PROD_PC_17606860422592689741,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1771.0
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQRgviKUm0qF_4jZAcQhX0BUMclUxRW6GUkDFjeaMg8brxpPrWZxd4GpkVk3BN6QIf_ebjMi_DYrXDjK3Z_EKrAQyFGAO7MN-wsj67p0PnAT9LGSy-31znzDw",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "Apple MacBook Air SSD 8 M2",
+      "seller": "Dero.fr",
+      "price": 1100.0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Apple MacBook Air SSD 8 M2  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:14347284417292085509,productid:1950104375711859288,headlineOfferDocid:10630353424022968597,imageDocid:5602242517535404824,rds:PC_1737448213449202346|PROD_PC_1737448213449202346,gpcid:1737448213449202346,mid:576462756045438204,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1100.0
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTt4o_vvF0QzXNcphCyuLBvRfzfRkT9-tW4YcZ5gMu8DNy_SccSSvkHVh306rfnz_2B5GnxctjJi5pEsNQLKh43FQFffxaAboa4_aZQGMv9GyzFjhtKaJqazg",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Marque non retenue",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable HP 15-fc0120nf",
+      "seller": "Brokland",
+      "price": 722.4,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Ordinateur portable HP 15-fc0120nf  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:8739813885831958655,productid:3162628691039078497,headlineOfferDocid:6980404436503450820,imageDocid:15052633496802097644,rds:PC_7772966203223585382|PROD_PC_7772966203223585382,gpcid:7772966203223585382,mid:576462576559344586,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 722.4
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTZgAPbdczwqqSXNHzjlWzu5oBEen5hfPj51lQsLWHcUAFNC2WVlxZAMV_LfkosV5be4FOjNW_GL1S2j1ZdikhHvHvohP2o_rUomnivAruNvp8NC6Y4Cyd0Fw",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Lenovo PC Gamer LOQ 15AHP11 15\" AMD Ryzen 7 250 32 Go DDR5 SSD 512 Go",
+      "seller": "KultureGeek",
+      "price": 1499.99,
+      "size": 15.0,
+      "condition": "À confirmer",
+      "specs": "Lenovo PC Gamer LOQ 15AHP11 15\" AMD Ryzen 7 250 32 Go DDR5 SSD 512 Go  {} ['PRIX EN BAISSE']",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:14205590702033212458,productid:16495173244679647766,headlineOfferDocid:9197747396388002383,imageDocid:7281196090231002008,gpcid:12242969096385859256,mid:576462576175877077,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1499.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSNYSIiMGkon_-QZtRoWbR1Ke25YFwPh9jue-B8_7tfxQuE1UnBhj5OMyo1MpNzJcxOetmHLwN26ip_Ui6uakniBiT66iRF2mUgjmKxLLRoKEqB4WDHKrG8",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable Dell 16 Windows 11 Famille 16 Go de mémoire DDR5",
+      "seller": "Dell France",
+      "price": 699.0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Ordinateur portable Dell 16 Windows 11 Famille 16 Go de mémoire DDR5  {} ['PRIX BAS']",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:16865410544763047896,productid:17672396898378645116,headlineOfferDocid:12000409149788755913,imageDocid:15668702146743290998,rds:PC_2977204131665272378|PROD_PC_2977204131665272378,gpcid:2977204131665272378,mid:576462913542450511,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 699.0
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRK5IUpy1AO1JuIMPN4MRf-S3iE9mQFpHAw_jftr7GZbTtEmFFs8V1tWFFCoM4oOJvJ_wBSlX3dzxQijWfhdp0kL6nkcSjz1Bjt01z6NIJK1ybhCYZyhjtCFA",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable Dell Latitude E6420",
+      "seller": "Cdiscount",
+      "price": 189.0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Ordinateur portable Dell Latitude E6420  {} ['PROMOTION']",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=productid:9019061763303618112,headlineOfferDocid:9019061763303618112,imageDocid:7272559762735775552,rds:PC_17173921041465380702|PROD_PC_17173921041465380702,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 189.0
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSH1Ivmhx3XbcRSgMS_5KCqcyQHbyzy0F2QK99d-52tzlDiqqC-HHOlckQ9JjhU5fJafTghpgbbrhi6wnGHj7KgN45fUC3MsAUYgxf_LOFY8I2eKvX2Dz-X",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "ASUS Vivobook 15 X1504MA-bq753w",
+      "seller": "LDLC",
+      "price": 679.94,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "ASUS Vivobook 15 X1504MA-bq753w  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:3070830063489154749,productid:1817854162345600811,headlineOfferDocid:18002124868137281943,imageDocid:3074930027833482491,gpcid:3120730884515836504,mid:576462567451599095,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 679.94
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSGTg4OnmJArcPNcnzovIeF4nzVHmwBdSwa_4eXevBtqC9NQ8PCOmi_973WyHtj5Y2Aa5lCA-jt-U4QLz0p5vt7oZHThCJBk2scZqsuhcktJdPojeGHQ30J",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Bouzerara Ordinateur Portable 18,5\", 24Go RAM - 1To SSD, Core jusqu'à 3,4 | PC Portable,6316 mAh, Clavier Numérique, WiFi 5, BT 5.0, USB 3.0, USB-C,",
+      "seller": "Amazon.fr - Seller",
+      "price": 489.99,
+      "size": 18.5,
+      "condition": "À confirmer",
+      "specs": "Bouzerara Ordinateur Portable 18,5\", 24Go RAM - 1To SSD, Core jusqu'à 3,4 | PC Portable,6316 mAh, Clavier Numérique, WiFi 5, BT 5.0, USB 3.0, USB-C,  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:2622558685155924253,productid:12085032620548367306,headlineOfferDocid:15884265224640180678,imageDocid:2958044149568313324,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 489.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS-eHoSQTPhm4t_DfMcn56MVISzV4IKIvoTUQcVEC-upzVCs8T0zWTuufVXJkZUHeXcoluUCp_MzpLg-jLUKIL9dufYmXJVdbKdBYYaEKRt-xKeOYN_OLZG",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Écran hors critères",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY"
+      ]
+    },
+    {
+      "name": "HP EliteBook x360 830 G7 13.3\" Core i5 10210U",
+      "seller": "refurbed.fr",
+      "price": 879.0,
+      "size": 13.3,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook x360 830 G7 13.3\" Core i5 10210U  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:13848019043263490511,productid:3509597893214007328,headlineOfferDocid:14555626373366730482,imageDocid:185990664549138999,rds:PC_1618963123443437687|PROD_PC_1618963123443437687,gpcid:1618963123443437687,mid:576462810945376766,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 879.0
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT8tH7ItcwDRdjJ2khGFX0oxXEEO0uhU65m1x1NeYdlZ2mUPrDOT7qD04HddstBa0JYVLkboX390GJM3mKbP9YjJdZNS_Ks2db0WbEbgMWy3Y29RT035lAQYw",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Performances CPU à confirmer",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Table de portable OEM d'usine 15.6 pouces ordinateur portable Intel Celeron Pentium Core I3I5I7 4/8GB DDR4 128/256SSD",
+      "seller": "Made-in-China.com - fr.made-in-china.com",
+      "price": 222.08,
+      "size": 15.6,
+      "condition": "À confirmer",
+      "specs": "Table de portable OEM d'usine 15.6 pouces ordinateur portable Intel Celeron Pentium Core I3I5I7 4/8GB DDR4 128/256SSD  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=productid:14537739358551410302,headlineOfferDocid:14537739358551410302,imageDocid:7688454707156364521,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 222.08
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQyuw1TetaGwAhPr5Vqw0mJfe64TjCwsOe33ysN5VPw7WXOmlgqMAP0AcS9c1HhMf3qvA3_vF5_PvU3o4Jk1ftKa3T4cHQ6rxwU-AvZ7hxuwm6UGo10ODyH",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Écran hors critères",
+        "RAM insuffisante",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable, 14 pouces FHD Display Laptop Windows 11 Home | avec Intel Celeron N3350 Processor, AZERTY Keyboard France, 4+64GB RAM, 256GB SSD,",
+      "seller": "Amazon.fr - Seller",
+      "price": 265.99,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Ordinateur portable, 14 pouces FHD Display Laptop Windows 11 Home | avec Intel Celeron N3350 Processor, AZERTY Keyboard France, 4+64GB RAM, 256GB SSD,  {} ['PROMOTION']",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=productid:13322448508492266446,headlineOfferDocid:13322448508492266446,imageDocid:10569039041879099536,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 265.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ1YYcuCPtiTvYQggZQajDsR0SLtm8SO6BWO18QngDskXrYAOmqO38joPzvONN8Ahmf__csQfjIegNJQU3eraLYuM82E5Ykk7Nuf22KTaQy8cXg-7wbJtCs8Q",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "SSD insuffisant",
+        "CPU exact",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "DELL latitude 5450 intel core ultra ordinateur porta",
+      "seller": "refurbed.fr",
+      "price": 810.62,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "DELL latitude 5450 intel core ultra ordinateur porta  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:12915585930353907791,productid:4689435359568213295,headlineOfferDocid:12432865504149918881,imageDocid:17362353567971485031,rds:PC_15422956008805660622|PROD_PC_15422956008805660622,gpcid:18289957085608152364,mid:576462918867692724,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 810.62
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS5GmwZn-6SPcXkTADtXGLJgjPQF_EFCiLdu90PsujUgig_oPndzr-XdUzn_rxsfL0_ITF0W4s0xH6uftKT8nEv_2Na3vbeC8DsBWUqwnS_GMTusB3MfPBSWQ",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Db04250 2 In 1 Laptop Intel Core Ultra",
+      "seller": "Dell France",
+      "price": 1628.78,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "Dell Db04250 2 In 1 Laptop Intel Core Ultra  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:11829929727255810634,productid:12961301696295314152,headlineOfferDocid:10007315046327380702,imageDocid:15488970262221880823,rds:PC_4559372802370971108|PROD_PC_4559372802370971108,gpcid:4559372802370971108,mid:576462898016471757,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1425.98
+        },
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 1628.78
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT4v87q5TbIFv2OV-xeaCZkcGQ7kqj3RQrFIGfJQXLAFLgUH7Iztby85MYiLjTvHnxN7DOD2X8UWtvABMaJsF9_q2vQruflpSXNaSHPimyo9gfmTQ1UcyX8tA",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 830 G5",
+      "seller": "refurbed.fr",
+      "price": 306.97,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook 830 G5  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:138605850115002282,productid:18248832667473782821,headlineOfferDocid:10468846225490245212,imageDocid:7993451797243405271,rds:PC_13203563569350857112|PROD_PC_13203563569350857112,gpcid:13203563569350857112,mid:576462511257199280,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 306.97
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTMhu_dU6tGo-9-UYLLWD0N6DCpXTQmtt7HIh6a8Qyl-sk47NMm8PRzLPK_RMk7prtJ89TeQEhf1w9cJc-NKEBdHK2VTCxjf2TamcAUaPCN",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EB845G8 R5 PRO 5650U 16GB 256GB W10P",
+      "seller": "refurbed.fr",
+      "price": 584.99,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EB845G8 R5 PRO 5650U 16GB 256GB W10P  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros&prds=catalogid:1473940354751062694,productid:6515619892743424421,headlineOfferDocid:10871640867121667691,imageDocid:13260976637501978284,rds:PC_13069491475881428096|PROD_PC_13069491475881428096,gpcid:13307232502164188270,mid:576462788812360284,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-29T22:40+00:00",
+          "price": 584.99
+        }
+      ],
+      "seen": "2026-11-29T22:40:04.564386+00:00",
+      "first_seen": "2026-11-29T22:40:04.564386+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTATDb1iCUcMDGj7aLkscsR-Crfur_u3lFyDAACvn_jgBspJhqWavN2o_ge2e38kHQKDFm5am3dgZeOEEc-XRVeVVyhROtp45Amh74gbG0",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Taille écran",
+        "SSD 512 Go",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
         "Windows 11",
@@ -2837,5 +4330,826 @@
       ]
     }
   ],
-  "status": "partiel"
+  "usage": {
+    "month": "2026-11",
+    "count": 25
+  },
+  "last_attempt": "2026-11-29T22:40:04.564386+00:00",
+  "diagnostics": [
+    {
+      "name": "Ordinateur Portable Asus 90NX0861-M00XZ0 14\" intel core ...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "https://www.galaxus.fr/fr/explore/alternatives-wit...",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "https://www.bol.com/be/fr/vaak-samen-gekocht/hp-14...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Darty : 21% de réduction sur le pack PC portable Asus 14\"",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Pc portable asus 14",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "Taille écran ambiguë",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus ExpertBook A7 14\" Ryzen AI 7 16Go 512Go SSD",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "Performances CPU à confirmer",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "ASUS ExpertBook P5 - 14 - AMD - 16 Go RAM - 512 Go SSD",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC-portable 14-16 (page 33)",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Écran hors critères",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Stockage - 512GB｜PC portables Pour les jeux",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Marque non retenue",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Promo PC Portable 16 pouces 512 Go pas cher",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Écran hors critères",
+        "Prix inconnu",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell latitude e5440 windows 7 i5 4gb 500gb",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 3510 | i5-10210U | 15.6\" | 16 GB | 256 GB SSD | Win 11 Pro | FR",
+      "category": "archive",
+      "reasons": [
+        "Écran hors critères",
+        "SSD insuffisant",
+        "Performances CPU à confirmer",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus Zenbook",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Acer Aspire 3 A315-23-A6LJ",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G7 Notebook PC Core i5-10310U",
+      "category": "prometteuse",
+      "reasons": [
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Acer Aspire Go 15 Portable",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus Ordinateur portable Vivobook E1504FA-BQ5451W 15\" AMD Ryzen 5 40 16 Go RAM LPDDR5 SSD 512 Go",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G7",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP ProBook 430 G7 Notebook 33.8 cm Touchscreen Full HD Intel Core i5 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6 Windows 10 Pro Silver",
+      "category": "archive",
+      "reasons": [
+        "RAM insuffisante",
+        "SSD insuffisant",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable HP OmniBook 3 17-dp0049nfx 17,3\" Full HD Copilot+PC AMD Ryzen 5 16 Go RAM 512 Go SSD Gris canevas",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Apple MacBook Pro M1",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Marque non retenue",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Lenovo IdeaPad Slim 3 15IPH11 - Ordinateur Portable 15.3'' WUXGA (Intel Core Ultra 5 322, RAM 16Go, SSD 512Go, Windows 11 Home) Clavier AZERTY",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable Hp OmniBook 3 16\" 2K Intel Core 3 8 Go RAM 512 Go SSD Argent",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "RAM insuffisante",
+        "CPU exact",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G8",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G9",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Acer Aspire Go 15 Portable",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable Lenovo IdeaPad Slim 3 14AMN8 14\" AMD Ryzen 5 Go RAM 512 Go SSD",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable ASUS ExpertBook P5 G2 16 pouces",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "ASUS ExpertBook P1 P1403CVA-S61680X Intel Core 5 210H Ordinateur portable 35,6 cm Full HD 16 Go DDR5-SDRAM 512 Go SSD",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook x360 1040 G6",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Pc Portable Danew 14\"dbook 143-cel/4/128go/argent",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable Hp EliteBook 840 G6 14\" Full HD Intel Core i5 8 Go RAM Go SSD Argent Reconditionné",
+      "category": "archive",
+      "reasons": [
+        "RAM insuffisante",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur Portable DREAMFYRE ANL5-3500U 15 6\" FHD IPS",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Performances CPU à confirmer",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Asus UX8406CA-QL027W 14\" 5.4 GHz - SSD 1 To - 16 Go AZERTY - Français",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "Apple MacBook Air SSD 8 M2",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Marque non retenue",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable HP 15-fc0120nf",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 840 G9",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Lenovo PC Gamer LOQ 15AHP11 15\" AMD Ryzen 7 250 32 Go DDR5 SSD 512 Go",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Écran hors critères",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable Dell 16 Windows 11 Famille 16 Go de mémoire DDR5",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable Dell Latitude E6420",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "ASUS Vivobook 15 X1504MA-bq753w",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Bouzerara Ordinateur Portable 18,5\", 24Go RAM - 1To SSD, Core jusqu'à 3,4 | PC Portable,6316 mAh, Clavier Numérique, WiFi 5, BT 5.0, USB 3.0, USB-C,",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Écran hors critères",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY"
+      ]
+    },
+    {
+      "name": "HP EliteBook x360 830 G7 13.3\" Core i5 10210U",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Performances CPU à confirmer",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Table de portable OEM d'usine 15.6 pouces ordinateur portable Intel Celeron Pentium Core I3I5I7 4/8GB DDR4 128/256SSD",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "Écran hors critères",
+        "RAM insuffisante",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable, 14 pouces FHD Display Laptop Windows 11 Home | avec Intel Celeron N3350 Processor, AZERTY Keyboard France, 4+64GB RAM, 256GB SSD,",
+      "category": "archive",
+      "reasons": [
+        "Marque non retenue",
+        "SSD insuffisant",
+        "CPU exact",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "DELL latitude 5450 intel core ultra ordinateur porta",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Db04250 2 In 1 Laptop Intel Core Ultra",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Db04250 2 In 1 Laptop Intel Core Ultra",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 830 G5",
+      "category": "prometteuse",
+      "reasons": [
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EB845G8 R5 PRO 5650U 16GB 256GB W10P",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    }
+  ],
+  "status": "ok"
 }
