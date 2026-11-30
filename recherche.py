@@ -5,39 +5,19 @@ from pathlib import Path
 
 
 def classify(o):
-    t=o['name']+' '+o.get('specs','')
+    t=o['name']+' '+str(o.get('specs',''))
     bad=[]; missing=[]
     if o.get('manual_rejection'): bad.append(o['manual_rejection'])
-    if re.search(r'\b(?:qwerty|qwertz)\b|clavier\s+(?:anglais|allemand|espagnol|italien)',t,re.I): bad.append('Clavier non AZERTY')
-    price=o.get('price',0)
-    if price>500: bad.append('Hors budget')
-    if not price:
-        missing.append('Prix inconnu')
-        prices=re.findall(r'(?<!\d)(\d{2,4})\s*€\s*(\d{2})?',t)
-        if prices and all(float(a)+float(b or 0)/100>500 for a,b in prices):
-            bad.append('Prix mentionnés supérieurs au budget')
-    if not any(re.search(r'\b'+re.escape(x)+r'\b',o['name'],re.I) for x in RULES['brands']): bad.append('Marque non retenue')
-    if not any(x in o.get('seller','').lower() for x in RULES['sellers']): missing.append('Fiabilité vendeur à vérifier')
-    codes=set(re.findall(r'\b(?:I[3579][ -]?)?(\d{4,5}(?:G[147]|HS|HX|[UHY])|\d{3}[UH])\b',t.upper()))
-    if codes and not codes.intersection(RULES['cpu']): missing.append('Performances CPU à confirmer')
-    if len(codes)!=1: missing.append('CPU exact')
-    sizes=[float(x.replace(',','.')) for x in re.findall(r'\b(1[0-9](?:[.,]\d+)?)\s*(?:pouces?|inches?|["″])',t,re.I)]
-    if o.get('size'): sizes.append(o['size'])
-    if sizes and all(x<13 or x>=15 for x in sizes): bad.append('Écran hors critères')
-    elif any(x<13 or x>=15 for x in sizes): missing.append('Taille écran ambiguë')
-    if not sizes: missing.append('Taille écran')
-    if re.search(r'\b(?:4|8)\s*(?:go|gb)\s*(?:de\s+)?(?:ram|ddr)',t,re.I): bad.append('RAM insuffisante')
-    if not re.search(r'\b(?:16|24|32|48|64)\s*(?:go|gb)\b',t,re.I): missing.append('RAM 16 Go')
-    if re.search(r'\b(?:128|256)\s*(?:go|gb)\s*(?:ssd|nvme)|\b(?:ssd|nvme)\s*(?:de\s+)?(?:128|256)\s*(?:go|gb)',t,re.I) and not re.search(r'\b(?:512\s*(?:go|gb)|[12]\s*(?:to|tb))',t,re.I): bad.append('SSD insuffisant')
-    if not re.search(r'\b(?:512\s*(?:go|gb)|[12]\s*(?:to|tb)|1024\s*(?:go|gb))\b',t,re.I): missing.append('SSD 512 Go')
-    if re.search(r'pour pièces|hors service|écran cassé|sans chargeur|batterie hs|état correct|état moyen',t,re.I): bad.append('État incompatible')
-    if not re.search(r'comme neuf|excellent état|état parfait|\bneuf\b',t,re.I): missing.append('État exact à vérifier')
-    if re.search(r'rupture de stock|épuisé|indisponible',t,re.I): bad.append('Stock indisponible')
-    missing.append('Livraison et stock à confirmer')
-    for pattern,label in [(r'windows\s*11','Windows 11'),(r'\bips\b','IPS'),(r'azerty','AZERTY'),(r'\busb\b','USB')]:
-        if not re.search(pattern,t,re.I): missing.append(label)
-    return ('archive' if bad else 'piste' if not price else 'prometteuse' if missing else 'conforme'),bad+missing
-
+    if (o.get('price') or 0)>800: bad.append('Hors budget')
+    if not o.get('price'): missing.append('Prix inconnu')
+    if not re.search(r'\b(?:portable|laptop|legion|loq|nitro|tuf|rog|omen|katana|victus|predator)\b',t,re.I): bad.append('Portable non identifié')
+    if not re.search(r'\bRTX\s*[- ]?(?:4050|4060|4070|4080|4090|5050|5060|5070|5080|5090)\b',t,re.I): bad.append('GPU cible non identifié')
+    if re.search(r'pour pièces|hors service|écran cassé|rupture de stock|indisponible',t,re.I): bad.append('État ou stock incompatible')
+    if not re.search(r'\b(?:16|24|32|48|64)\s*(?:go|gb)\b',t,re.I): missing.append('RAM à confirmer')
+    if not re.search(r'512\s*(?:go|gb)|[12]\s*(?:to|tb)|1024\s*(?:go|gb)',t,re.I): missing.append('SSD à confirmer')
+    if o.get('size') and not 15<=o['size']<18: bad.append('Taille hors cible')
+    missing.append('TGP, prix livré, stock, garantie et état à vérifier')
+    return ('archive' if bad else 'piste' if not o.get('price') else 'prometteuse'),bad+missing
 
 def product_price(url):
     # Only public merchant product pages; no login or bypass.
@@ -45,7 +25,7 @@ def product_price(url):
     allowed=('fnac.com','darty.com','laptopservice.fr','trade-discount.com','afbshop.fr','backmarket.fr','boulanger.com','cdiscount.com','smaaart.fr','bureau-vallee.fr','topbiz.fr','materiel.net','ldlc.com')
     if not any(host==d or host.endswith('.'+d) for d in allowed): return 0
     try:
-        req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; NoelleTech/1.0)'})
+        req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; GamingRadar/1.0)'})
         with urllib.request.urlopen(req,timeout=8) as response:
             html=response.read(1500000).decode('utf-8','replace')
         prices=set()
@@ -71,14 +51,13 @@ def product_price(url):
 def main():
     key=os.environ['SERPAPI_KEY']
     now=datetime.datetime.now(datetime.timezone.utc)
-    path=Path('offres.json')
-    old=json.loads(path.read_text(encoding='utf-8'))
+    path=Path('gaming-auto.json')
+    old=json.loads(path.read_text(encoding='utf-8')) if path.exists() else {'offers':[]}
     month=now.strftime('%Y-%m')
     usage=old.get('usage',{})
     count=usage.get('count',0) if usage.get('month')==month else 0
     limit=int(os.getenv('SERPAPI_MONTHLY_LIMIT','240'))
-    queries=["Lenovo ThinkPad T14 Gen 2 Ryzen 5650U 16 Go 512 Go reconditionné 500 euros","HP EliteBook 845 G8 Ryzen 5650U 16 Go 512 Go reconditionné","Dell Latitude 5420 5430 i5 16 Go 512 Go reconditionné 500 euros","HP EliteBook 840 G8 16 Go 512 Go AZERTY","Lenovo ThinkPad X13 Gen 2 16 Go 512 Go reconditionné","HP EliteBook 830 G8 16 Go 512 Go","Dell Latitude 5320 5330 16 Go 512 Go","Lenovo IdeaPad Slim 3 14 Ryzen 5 16 Go 512 Go promotion","Acer Aspire 14 Asus Vivobook 14 Ryzen 5 16 Go 512 Go promotion","site:backmarket.fr ThinkPad EliteBook Latitude 16 Go 512 Go","site:trade-discount.com 14 pouces 16 Go 512 Go","site:afbshop.fr 14 pouces 16 Go 512 Go","site:smaaart.fr EliteBook ThinkPad 16 Go 512 Go","site:refurbed.fr ThinkPad EliteBook 16 Go 512 Go","site:laptopservice.fr Latitude EliteBook 16 Go 512 Go","site:boulanger.com PC portable 14 Ryzen 5 16 Go 512 Go"]
-    queries += ["PC portable 14 pouces 16 Go 512 Go AZERTY Windows 11 moins de 500 euros", "ThinkPad L14 T14s Gen 2 16 Go 512 Go AZERTY", "HP ProBook 440 G8 G9 16 Go 512 Go AZERTY", "Dell Latitude 5430 7330 7430 16 Go 512 Go AZERTY", "site:pcportableoccasion.com 16 Go 512 Go 14 pouces", "site:fnac.com ordinateur portable 14 16 Go 512 Go", "site:darty.com ordinateur portable 14 16 Go 512 Go", "site:cdiscount.com ordinateur portable 14 16 Go 512 Go AZERTY"]
+    queries=["PC portable gaming RTX 4060 800 euros 16 Go","Lenovo Legion LOQ RTX 4060 occasion","Asus TUF ROG RTX 4060 800 euros","HP Omen Victus RTX 4060 occasion","Acer Nitro Predator RTX 4060 800 euros","PC portable RTX 5060 promotion 800 euros","PC portable RTX 4070 occasion 800 euros","PC portable RTX 4050 16 Go promotion","site:leboncoin.fr portable RTX 4060","site:backmarket.fr RTX 4060 portable","site:fnac.com portable RTX 4060","site:ldlc.com portable RTX 4060"]
     by_id={(o['name'],o.get('seller','')):o for o in old.get('offers',[])}
     rejected_urls={o.get('url') for o in old.get('offers',[]) if o.get('manual_rejection') and o.get('url')}
     logs=[]; errors=0; success=0
@@ -131,7 +110,7 @@ def main():
             history=list(previous.get('history',[]))
             if price and (not history or history[-1]['price']!=price or history[-1]['date'][:10]!=now.date().isoformat()):
                 history.append({'date':now.isoformat(timespec='minutes'),'price':price})
-            o=dict(name=title,seller=seller,price=price,size=float(size.group(1).replace(',','.')) if size else 0,condition='Reconditionné' if re.search(r'reconditionn|refurbished',t,re.I) else 'Neuf' if re.search(r'\bneuf\b',t,re.I) else 'À confirmer',specs=t,verified=False,url=url,history=history[-50:],seen=now.isoformat(),first_seen=previous.get('first_seen',now.isoformat()),image=item.get('thumbnail') or previous.get('image',''),origin=engine,note='Prix livré, stock, garantie et état à vérifier chez le vendeur.')
+            o=dict(name=title,seller=seller,price=price or None,size=float(size.group(1).replace(',','.')) if size else 0,condition='Reconditionné' if re.search(r'reconditionn|refurbished',t,re.I) else 'Neuf' if re.search(r'\bneuf\b',t,re.I) else 'À confirmer',specs=t,verified=False,url=url,history=history[-50:],seen=now.isoformat(),first_seen=previous.get('first_seen',now.isoformat()),image=item.get('thumbnail') or previous.get('image',''),origin=engine,note='Prix livré, stock, garantie et état à vérifier chez le vendeur.')
             if previous.get('manual_rejection') or url in rejected_urls: o['manual_rejection']=previous.get('manual_rejection') or 'Annonce déjà écartée manuellement'
             category,reasons=classify(o)
             o.update(category=category,reasons=reasons)
