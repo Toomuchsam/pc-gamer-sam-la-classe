@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:40+00:00",
+  "updated": "2026-11-30T08:10+00:00",
   "offers": [
     {
       "name": "Pc Portable 16 Pouces i7 8750H 6C/12T 16Go 512Go Ssd Uhd 630 Wifi 5 Hdmi Windows 11 Pro Ordinateur Performant Gris MICREAR",
@@ -163,28 +163,28 @@
       "price": 0,
       "size": 0,
       "condition": "Reconditionné",
-      "specs": "Ordinateur portable Dell reconditionné en France - smaaart PC portables Dell Reconditionnés ; Dell Latitude 553015,6\" - Core i5 1245U 1,6 GHz - RAM 16 Go - SSD 256 Go · 377,99 € 419,99 € ; Dell Latitude 542014\" - Core i5 ...",
+      "specs": "Ordinateur portable Dell reconditionné en France - smaaart PC portables Dell Reconditionnés en France - Ordinateurs 100% fonctionnels - Garantie jusqu'à 24 mois ✓ Satisfait ou Remboursé pendant 15 jours. {'bottom': {'extensions': ['Livraison gratuite', 'Retours sous 30 jour(s)'], 'detected_extensions': {'retours_sous_jour_s': 30}}} []",
       "verified": false,
-      "url": "https://smaaart.fr/476-pc-portables-dell-reconditionnes?srsltid=AYCX9vKlQKI0ySXfnwsYoAmqARtQFj2D7XyV25K4wrYmOIdMH_vGHeHh",
+      "url": "https://smaaart.fr/476-pc-portables-dell-reconditionnes?srsltid=AY6E960MBa9vk-vls9QjHmw_id9hVXuFsPpYDLX7vToyGrHm6AAPdaIf",
       "history": [],
-      "seen": "2026-11-26T20:43:14.060164+00:00",
+      "seen": "2026-11-30T08:10:55.450009+00:00",
       "first_seen": "2026-11-26T20:43:14.060164+00:00",
-      "image": "https://serpapi.com/searches/6b0899e22c2f13788783bc02/images/ZrlqgFYDLtAkpvaa_7LZA-NtqZvk2ejpT8ee369NPhA.webp",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TdiLfuUFzuGMb0XZKjti0ns.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "archive",
+      "category": "piste",
       "reasons": [
-        "SSD insuffisant",
         "Prix inconnu",
+        "CPU exact",
         "Taille écran",
+        "RAM 16 Go",
         "SSD 512 Go",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB",
-        "Relevé ancien"
+        "USB"
       ]
     },
     {
@@ -726,7 +726,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -754,7 +755,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -772,7 +774,7 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
@@ -781,7 +783,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -809,7 +812,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -835,7 +839,8 @@
         "Livraison et stock à confirmer",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -864,7 +869,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -896,7 +902,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -924,7 +931,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -942,7 +950,7 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "CPU exact",
@@ -951,7 +959,8 @@
         "Windows 11",
         "IPS",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -969,7 +978,7 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
@@ -979,7 +988,8 @@
         "Livraison et stock à confirmer",
         "Windows 11",
         "AZERTY",
-        "USB"
+        "USB",
+        "Relevé ancien"
       ]
     },
     {
@@ -4328,819 +4338,675 @@
         "AZERTY",
         "USB"
       ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 Ordinateur Portable Professionnel ...",
+      "seller": "Amazon",
+      "price": 493.0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook 845 G8 Ordinateur Portable Professionnel ... HP EliteBook 845 G8 Ordinateur Portable Professionnel 14'' (Écran FHD, AMD Ryzen 5 Pro 5650U, 16 Go de RAM, SSD 512 Go, Clavier QWERTY, Windows 11 Pro) ... {'bottom': {'detected_extensions': {'price': 49300, 'currency': '€', 'retours_sous_jour_s': 30}, 'extensions': ['493,00 €', 'En stock', 'Livraison gratuite', 'Retours sous 30 jour(s)']}} []",
+      "verified": false,
+      "url": "https://www.amazon.fr/HP-EliteBook-845-Business-Reconditionn%C3%A9/dp/B0FP2FNLYZ",
+      "history": [
+        {
+          "date": "2026-11-30T08:10+00:00",
+          "price": 493.0
+        }
+      ],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f8f391b38c65b47284b/images/BonHge6rFBj0-kGwGkKwSoSIhHu_LJV1w_6RoHaY_j8.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Clavier non AZERTY",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 14\" Reconditionné",
+      "seller": "Back Market",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "HP EliteBook 845 G8 14\" Reconditionné HP EliteBook 845 G8 14\" ; AZERTY - Français 385,00 € ; Commentaires du reconditionneur :Produit reconditionné en France, révisé par nos techniciens dans notre ... {'bottom': {'detected_extensions': {'price': 38500, 'currency': '€ à €', '€_de_livraison': 749, 'retours_sous_jour_s': 30}, 'extensions': ['385,00 € à 967,00 €', 'En stock', '7,49 € de livraison', 'Retours sous 30 jour(s)']}} []",
+      "verified": false,
+      "url": "https://www.backmarket.fr/fr-fr/p/hp-elitebook-845-g8-14",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f8f391b38c65b47284b/images/BonHge6rFBj0-kGwGkKwSp8XXDuc5hkTt5NoHIddaz0.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 - 14\" Full HD - État correct",
+      "seller": "ITJustGood",
+      "price": 469.9,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "HP EliteBook 845 G8 - 14\" Full HD - État correct Achetez en ligne l'HP EliteBook 845 G8 au meilleur prix sur ITJustGood. Un PC portable Windows 11 de 14 pouces FHD avec Ryzen 5, 16Go RAM et 512Go SSD. {'bottom': {'detected_extensions': {'price': 46990, 'currency': '€'}, 'extensions': ['469,90 €', 'Épuisé']}} []",
+      "verified": false,
+      "url": "https://www.itjustgood.com/ultrabook-reconditionne-hp-elitebook-845-g8-amd-ryzen-5-pro-5650u-16go-512go-ssd-14-pouces-windows-11-etat-correct-03td7141.html",
+      "history": [
+        {
+          "date": "2026-11-30T08:10+00:00",
+          "price": 469.9
+        }
+      ],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f8f391b38c65b47284b/images/BonHge6rFBj0-kGwGkKwSpvxFRVhgFuq7YCYqxCnTho.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "État incompatible",
+        "Stock indisponible",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 14\" reconditionné",
+      "seller": "Combak",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "HP EliteBook 845 G8 14\" reconditionné Oui, le HP EliteBook 845 G8 14\" possède jusqu'à 64 Go de RAM et un processeur 6 cœurs AMD Ryzen 5 5650U. Ce duo assure que même en lançant de nombreux ... {'top': {'detected_extensions': {'rating': 4.3, 'reviews': 89, 'price_from': 249.0, 'price_to': 849.0, 'currency': '€', 'retours_sous_jours': 14}, 'extensions': ['4,3(89)', '249,00 € à 849,00 €', '3,99 € de livraison', 'Retours sous 14 jour(s)']}} []",
+      "verified": false,
+      "url": "https://www.combak.co/ordinateur-portable/hp/hp-elitebook-845-g8-14--07b03277-87f2-4511-a366-4ef08aa60498",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f8f391b38c65b47284b/images/BonHge6rFBj0-kGwGkKwSoywMmGDZk7Aj1pcIUlUotc.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845",
+      "seller": "Cdiscount",
+      "price": 0,
+      "size": 0,
+      "condition": "Reconditionné",
+      "specs": "HP EliteBook 845 HP EliteBook 845 G7 AMD Ryzen 5 PRO 4650U 16 Go de RAM SSD 512 Go Windows 11 pro + Pack office offert. Reconditionné - Très bon état. Livraison gratuite. i. {} []",
+      "verified": false,
+      "url": "https://www.cdiscount.com/informatique/r-hp+elitebook+845.html",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f8f391b38c65b47284b/images/BonHge6rFBj0-kGwGkKwSiH7QgGXnG6Y37hj5qERhhY.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Hp Elitebook 845 G8",
+      "seller": "Amazon",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "Hp Elitebook 845 G8 HP EliteBook 845 G8 14\" 1920 x 1080 Full HD AMD Ryzen 5 PRO 5650U Disque dur SSD 256 Go Mémoire 16 Go Windows 11 Pro Webcam Ordinateur portable (reconditionné). {} []",
+      "verified": false,
+      "url": "https://www.amazon.fr/hp-elitebook-845-g8/s?k=hp+elitebook+845+g8",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f8f391b38c65b47284b/images/BonHge6rFBj0-kGwGkKwSvra0bz7HywHZihEcrn1YCk.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "SSD insuffisant",
+        "Prix inconnu",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Portable HP EliteBook 845 G8 Pro 5650U 14\" 16GO ...",
+      "seller": "Portatilmovil",
+      "price": 313.67,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "Portable HP EliteBook 845 G8 Pro 5650U 14\" 16GO ... HP EliteBook 845 G8 reconditionné est un ordinateur portable pensé pour un usage professionnel qui offre performances et mobilité. · AMD Ryzen 5 PRO 5650U, · 16 ... {'top': {'detected_extensions': {'rating': 3.5, 'reviews': 2, 'price': 313.67, 'currency': '€'}, 'extensions': ['3,5(2)', '313,67 €', 'En stock', 'Livraison gratuite']}} []",
+      "verified": false,
+      "url": "https://www.portatilmovil.com/fr/ordinateurs-portables-reconditionnes/52045-ordinateur-portable-hp-elitebook-845-g8-ryzen-5-pro-5650u-16-go-256-go-ssd.html?srsltid=AY6E963B6uo4cHQPXC6P-dc2JJbuWhJKy7BdbEU-ibMNBsTi08gKstrn",
+      "history": [
+        {
+          "date": "2026-11-30T08:10+00:00",
+          "price": 313.67
+        }
+      ],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f8f391b38c65b47284b/images/BonHge6rFBj0-kGwGkKwSlKkJ2s9oDmFVbWRAEcZmNY.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 reconditionné - Furbify",
+      "seller": "furbify.fr",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "HP EliteBook 845 G8 reconditionné - Furbify HP EliteBook 845 G8 ordinateur portable reconditionné. AMD Ryzen 5 Pro 5650u · 12 GB RAM · 2 TB SSD · 14\" · Windows 11 Pro. Qualité: Excellent. Année de ... {'bottom': {'extensions': ['Livraison gratuite', 'Retours sous 30 jour(s)'], 'detected_extensions': {'retours_sous_jour_s': 30}}} []",
+      "verified": false,
+      "url": "https://www.furbify.fr/EliteBook-845-G8-nb-5F15229151-94",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC Portable Latitude Reconditionné",
+      "seller": "Kiatoo",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "PC Portable Latitude Reconditionné Dell Latitude 5430 14\" i5 Gen 12 - 16Go RAM 512Go SSD Windows 11. Dell Latitude 5430 14\" i5 Gen 12 16Go RAM 512Go SSD Windows 11. Livraison gratuite. Intel Core ... {} []",
+      "verified": false,
+      "url": "https://www.kiatoo.com/s/65/pc-portables-latitude?srsltid=AY6E960HtBKaF1LBeNGEkp_hc85J5vOv10FcyEDyv7e6beogyVIfl0w4",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TRGJkPxuGAP0LLDA3w3vl1U.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5420 - 14\" HD - ITJustGood",
+      "seller": "ITJustGood",
+      "price": 579.9,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Dell Latitude 5420 - 14\" HD - ITJustGood Dell Latitude 5420 - 14\" HD ; Fréquence (en GHz), 2.6 ; Mémoire vive (RAM), 16 Go ; Type RAM (ddr), ddr4 ; Disque de stockage (en Go), 512 ; Type de disque, SSD. {'top': {'detected_extensions': {'rating': 4.4, 'reviews': 33, 'price': 579.9, 'currency': '€', 'retours_sous_jours': 30}, 'extensions': ['4,4(33)', '579,90 €', 'En stock', 'Livraison gratuite', 'Retours sous 30 jour(s)']}} []",
+      "verified": false,
+      "url": "https://www.itjustgood.com/ordinateur-portable-reconditionne-dell-latitude-5420-intel-core-i5-1145g7-16go-ddr4-512go-ssd-14-pouces-windows-11-03td7053.html",
+      "history": [
+        {
+          "date": "2026-11-30T08:10+00:00",
+          "price": 579.9
+        }
+      ],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TX12QVndnOQadLJYklGU3aY.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 (i5-2) - PC portable reconditionné",
+      "seller": "LDLC",
+      "price": 483.55,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "Dell Latitude 5430 (i5-2) - PC portable reconditionné 14\" Mat/Anti-reflets Intel Core i5-1145G7 - SSD 512 Go NVMe 16 Go - Windows 11 Pro ... 16 Go, SSD 512 Go - Reconditionné. 521€. {'top': {'detected_extensions': {'rating': 5.0, 'reviews': 1, 'price': 483.55, 'currency': '€'}, 'extensions': ['5,0(1)', '483,55 €', 'En stock']}} []",
+      "verified": false,
+      "url": "https://www.ldlc.com/fiche/PB00699334.html",
+      "history": [
+        {
+          "date": "2026-11-30T08:10+00:00",
+          "price": 483.55
+        }
+      ],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TchB2IiGgC7g84hF31t0zSc.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable 14\" reconditionné DELL Latitude 5430 i5 16 ...",
+      "seller": "Detag Informatique",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "PC portable 14\" reconditionné DELL Latitude 5430 i5 16 ... PC portable 14\" reconditionné DELL Latitude 5430 i5 16 Go 512 Go · Grade A ; Ethernet/LAN, Oui ; LAN Ethernet : taux de transfert des données, 10,100,1000 Mbit/s. {} []",
+      "verified": false,
+      "url": "https://www.detag-informatique.fr/produits/la5430i51216512ra/",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TUtzLYlOS1wb0RhwnoA16pk.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Amazon.fr : Dell Latitude 5420",
+      "seller": "Amazon",
+      "price": 0,
+      "size": 14.0,
+      "condition": "À confirmer",
+      "specs": "Amazon.fr : Dell Latitude 5420 Dell Latitude 5420 14\" 1920 x 1080 Full HD Intel Core i5 1145G7 Disque dur SSD 512 Go Mémoire 16 Go Windows 11 Pro Fingerprint Webcam Ordinateur portable ( ... {} []",
+      "verified": false,
+      "url": "https://www.amazon.fr/dell-latitude-5420/s?k=dell+latitude+5420",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TU3Jl2cMMXtXJOO5cCHhQoQ.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ce PC portable Dell passe de 957 à 399 € et les ...",
+      "seller": "Ouest-France",
+      "price": 399.0,
+      "size": 0,
+      "condition": "Reconditionné",
+      "specs": "Ce PC portable Dell passe de 957 à 399 € et les ... Ce PC portable Dell reconditionné intègre un processeur Core i5 de 11e génération associé à 256 Go de stockage et 16 Go de RAM. Le PC portable ... {} []",
+      "verified": false,
+      "url": "https://www.ouest-france.fr/shopping/marques/back-market/ce-pc-portable-dell-passe-de-957-a-399-euros-et-les-internautes-ne-sen-privent-pas-ce-samedi-d2276afe-cd4f-11f1-bf87-17eca79cb13c",
+      "history": [
+        {
+          "date": "2026-11-30T08:10+00:00",
+          "price": 399.0
+        }
+      ],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TftOcoBv6rmbHX5uRD5Xt6Q.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5420 14\" reconditionné",
+      "seller": "Combak",
+      "price": 0,
+      "size": 14.0,
+      "condition": "Reconditionné",
+      "specs": "Dell Latitude 5420 14\" reconditionné Aujourd'hui, un Dell Latitude 5420 14\" reconditionné se trouve à partir de 239 €, contre 163 € au plus bas sur 90 jours (le 25 août). Sur 30 jours, le prix mini ... {'top': {'detected_extensions': {'rating': 4.3, 'reviews': 1226, 'price': 239.0, 'currency': '€'}, 'extensions': ['4,3(1 226)', '239,00 €', 'En stock', '3,99 € de livraison']}} []",
+      "verified": false,
+      "url": "https://www.combak.co/ordinateur-portable/dell/dell-latitude-5420-14--a871b3a0-266c-42a3-a451-9e9bbba7b84e",
+      "history": [],
+      "seen": "2026-11-30T08:10:55.450009+00:00",
+      "first_seen": "2026-11-30T08:10:55.450009+00:00",
+      "image": "https://serpapi.com/searches/6b0d2f9167e83306632c113f/images/TxJWT42uHCoouWKNsl90TVow9AFlLrKNy7q3qftcr0s.jpg",
+      "origin": "google",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
     }
   ],
   "usage": {
     "month": "2026-11",
-    "count": 25
+    "count": 27
   },
-  "last_attempt": "2026-11-29T22:40:04.564386+00:00",
+  "last_attempt": "2026-11-30T08:10:55.450009+00:00",
   "diagnostics": [
     {
-      "name": "Ordinateur Portable Asus 90NX0861-M00XZ0 14\" intel core ...",
+      "name": "HP EliteBook 845 G8 Ordinateur Portable Professionnel ...",
+      "category": "archive",
+      "reasons": [
+        "Clavier non AZERTY",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 14\" Reconditionné",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 - 14\" Full HD - État correct",
+      "category": "archive",
+      "reasons": [
+        "État incompatible",
+        "Stock indisponible",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 14\" reconditionné",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Taille écran",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Hp Elitebook 845 G8",
+      "category": "archive",
+      "reasons": [
+        "SSD insuffisant",
+        "Prix inconnu",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Portable HP EliteBook 845 G8 Pro 5650U 14\" 16GO ...",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "HP EliteBook 845 G8 reconditionné - Furbify",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "RAM 16 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC Portable Latitude Reconditionné",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5420 - 14\" HD - ITJustGood",
+      "category": "archive",
+      "reasons": [
+        "Hors budget",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ordinateur portable Dell reconditionné en France - smaaart",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "CPU exact",
+        "Taille écran",
+        "RAM 16 Go",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5430 (i5-2) - PC portable reconditionné",
+      "category": "prometteuse",
+      "reasons": [
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "PC portable 14\" reconditionné DELL Latitude 5430 i5 16 ...",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Amazon.fr : Dell Latitude 5420",
+      "category": "piste",
+      "reasons": [
+        "Prix inconnu",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Ce PC portable Dell passe de 957 à 399 € et les ...",
+      "category": "prometteuse",
+      "reasons": [
+        "Fiabilité vendeur à vérifier",
+        "CPU exact",
+        "Taille écran",
+        "SSD 512 Go",
+        "État exact à vérifier",
+        "Livraison et stock à confirmer",
+        "Windows 11",
+        "IPS",
+        "AZERTY",
+        "USB"
+      ]
+    },
+    {
+      "name": "Dell Latitude 5420 14\" reconditionné",
       "category": "piste",
       "reasons": [
         "Prix inconnu",
         "Fiabilité vendeur à vérifier",
         "CPU exact",
         "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "https://www.galaxus.fr/fr/explore/alternatives-wit...",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "https://www.bol.com/be/fr/vaak-samen-gekocht/hp-14...",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Darty : 21% de réduction sur le pack PC portable Asus 14\"",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Pc portable asus 14",
-      "category": "prometteuse",
-      "reasons": [
-        "Fiabilité vendeur à vérifier",
-        "Taille écran ambiguë",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Asus ExpertBook A7 14\" Ryzen AI 7 16Go 512Go SSD",
-      "category": "prometteuse",
-      "reasons": [
-        "Fiabilité vendeur à vérifier",
-        "Performances CPU à confirmer",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "ASUS ExpertBook P5 - 14 - AMD - 16 Go RAM - 512 Go SSD",
-      "category": "prometteuse",
-      "reasons": [
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "PC-portable 14-16 (page 33)",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Écran hors critères",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Stockage - 512GB｜PC portables Pour les jeux",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Marque non retenue",
-        "Performances CPU à confirmer",
-        "Taille écran",
-        "RAM 16 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Promo PC Portable 16 pouces 512 Go pas cher",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Écran hors critères",
-        "Prix inconnu",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "USB"
-      ]
-    },
-    {
-      "name": "Dell latitude e5440 windows 7 i5 4gb 500gb",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Dell Latitude 3510 | i5-10210U | 15.6\" | 16 GB | 256 GB SSD | Win 11 Pro | FR",
-      "category": "archive",
-      "reasons": [
-        "Écran hors critères",
-        "SSD insuffisant",
-        "Performances CPU à confirmer",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Asus Zenbook",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Acer Aspire 3 A315-23-A6LJ",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 840 G7 Notebook PC Core i5-10310U",
-      "category": "prometteuse",
-      "reasons": [
-        "Performances CPU à confirmer",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Acer Aspire Go 15 Portable",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Asus Ordinateur portable Vivobook E1504FA-BQ5451W 15\" AMD Ryzen 5 40 16 Go RAM LPDDR5 SSD 512 Go",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Écran hors critères",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 840 G7",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP ProBook 430 G7 Notebook 33.8 cm Touchscreen Full HD Intel Core i5 8 GB DDR4-SDRAM 256 GB SSD Wi-Fi 6 Windows 10 Pro Silver",
-      "category": "archive",
-      "reasons": [
-        "RAM insuffisante",
-        "SSD insuffisant",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "PC portable HP OmniBook 3 17-dp0049nfx 17,3\" Full HD Copilot+PC AMD Ryzen 5 16 Go RAM 512 Go SSD Gris canevas",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Écran hors critères",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Apple MacBook Pro M1",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Marque non retenue",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Lenovo IdeaPad Slim 3 15IPH11 - Ordinateur Portable 15.3'' WUXGA (Intel Core Ultra 5 322, RAM 16Go, SSD 512Go, Windows 11 Home) Clavier AZERTY",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "USB"
-      ]
-    },
-    {
-      "name": "PC portable Hp OmniBook 3 16\" 2K Intel Core 3 8 Go RAM 512 Go SSD Argent",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Écran hors critères",
-        "RAM insuffisante",
-        "CPU exact",
-        "RAM 16 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 840 G8",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 840 G9",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Acer Aspire Go 15 Portable",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "PC portable Lenovo IdeaPad Slim 3 14AMN8 14\" AMD Ryzen 5 Go RAM 512 Go SSD",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "RAM 16 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Ordinateur portable ASUS ExpertBook P5 G2 16 pouces",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Écran hors critères",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "ASUS ExpertBook P1 P1403CVA-S61680X Intel Core 5 210H Ordinateur portable 35,6 cm Full HD 16 Go DDR5-SDRAM 512 Go SSD",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Fiabilité vendeur à vérifier",
-        "Performances CPU à confirmer",
-        "Taille écran",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook x360 1040 G6",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Pc Portable Danew 14\"dbook 143-cel/4/128go/argent",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "PC portable Hp EliteBook 840 G6 14\" Full HD Intel Core i5 8 Go RAM Go SSD Argent Reconditionné",
-      "category": "archive",
-      "reasons": [
-        "RAM insuffisante",
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Ordinateur Portable DREAMFYRE ANL5-3500U 15 6\" FHD IPS",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Performances CPU à confirmer",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Asus UX8406CA-QL027W 14\" 5.4 GHz - SSD 1 To - 16 Go AZERTY - Français",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "USB"
-      ]
-    },
-    {
-      "name": "Apple MacBook Air SSD 8 M2",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Marque non retenue",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Ordinateur portable HP 15-fc0120nf",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 840 G9",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Lenovo PC Gamer LOQ 15AHP11 15\" AMD Ryzen 7 250 32 Go DDR5 SSD 512 Go",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Écran hors critères",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Ordinateur portable Dell 16 Windows 11 Famille 16 Go de mémoire DDR5",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Ordinateur portable Dell Latitude E6420",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "ASUS Vivobook 15 X1504MA-bq753w",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Bouzerara Ordinateur Portable 18,5\", 24Go RAM - 1To SSD, Core jusqu'à 3,4 | PC Portable,6316 mAh, Clavier Numérique, WiFi 5, BT 5.0, USB 3.0, USB-C,",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Écran hors critères",
-        "CPU exact",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY"
-      ]
-    },
-    {
-      "name": "HP EliteBook x360 830 G7 13.3\" Core i5 10210U",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Performances CPU à confirmer",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Table de portable OEM d'usine 15.6 pouces ordinateur portable Intel Celeron Pentium Core I3I5I7 4/8GB DDR4 128/256SSD",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "Écran hors critères",
-        "RAM insuffisante",
-        "Fiabilité vendeur à vérifier",
-        "CPU exact",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Ordinateur portable, 14 pouces FHD Display Laptop Windows 11 Home | avec Intel Celeron N3350 Processor, AZERTY Keyboard France, 4+64GB RAM, 256GB SSD,",
-      "category": "archive",
-      "reasons": [
-        "Marque non retenue",
-        "SSD insuffisant",
-        "CPU exact",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "IPS",
-        "USB"
-      ]
-    },
-    {
-      "name": "DELL latitude 5450 intel core ultra ordinateur porta",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Dell Db04250 2 In 1 Laptop Intel Core Ultra",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "Dell Db04250 2 In 1 Laptop Intel Core Ultra",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EliteBook 830 G5",
-      "category": "prometteuse",
-      "reasons": [
-        "CPU exact",
-        "Taille écran",
-        "RAM 16 Go",
-        "SSD 512 Go",
-        "État exact à vérifier",
-        "Livraison et stock à confirmer",
-        "Windows 11",
-        "IPS",
-        "AZERTY",
-        "USB"
-      ]
-    },
-    {
-      "name": "HP EB845G8 R5 PRO 5650U 16GB 256GB W10P",
-      "category": "archive",
-      "reasons": [
-        "Hors budget",
-        "Taille écran",
         "SSD 512 Go",
         "État exact à vérifier",
         "Livraison et stock à confirmer",
