@@ -8,6 +8,10 @@ def classify(o):
     t=o['name']+' '+str(o.get('specs',''))
     bad=[]; missing=[]
     if o.get('manual_rejection'): bad.append(o['manual_rejection'])
+    if re.search(r'pixels? morts?|écran fissuré|batterie hs|sans chargeur',t,re.I): missing.append('Défaut matériel signalé')
+    if re.search(r'\b(?:qwerty|qwertz)\b',t,re.I): missing.append('Clavier non AZERTY')
+    if re.search(r'\bRTX\s*[- ]?4050\b',t,re.I) and (o.get('price') or 0)>650: bad.append('RTX 4050 trop chère selon seuil de sélection')
+    if re.search(r'\b8\s*(?:go|gb)\s*(?:de\s+)?(?:ram|ddr[45])',t,re.I): missing.append('RAM à augmenter')
     if (o.get('price') or 0)>800: bad.append('Hors budget')
     if not o.get('price'): missing.append('Prix inconnu')
     if not re.search(r'\b(?:portable|laptop|legion|loq|nitro|tuf|rog|omen|katana|victus|predator)\b',t,re.I): bad.append('Portable non identifié')
@@ -22,7 +26,7 @@ def classify(o):
 def product_price(url):
     # Only public merchant product pages; no login or bypass.
     host=(urlsplit(url).hostname or '').lower()
-    allowed=('fnac.com','darty.com','laptopservice.fr','trade-discount.com','afbshop.fr','backmarket.fr','boulanger.com','cdiscount.com','smaaart.fr','bureau-vallee.fr','topbiz.fr','materiel.net','ldlc.com')
+    allowed=('fnac.com','darty.com','laptopservice.fr','trade-discount.com','afbshop.fr','backmarket.fr','boulanger.com','cdiscount.com','smaaart.fr','bureau-vallee.fr','topbiz.fr','materiel.net','ldlc.com','pccomponentes.fr','rakuten.com','fr.shopping.rakuten.com','leboncoin.fr','easycash.fr','cashconverters.fr')
     if not any(host==d or host.endswith('.'+d) for d in allowed): return 0
     try:
         req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; GamingRadar/1.0)'})
@@ -57,7 +61,7 @@ def main():
     usage=old.get('usage',{})
     count=usage.get('count',0) if usage.get('month')==month else 0
     limit=int(os.getenv('SERPAPI_MONTHLY_LIMIT','240'))
-    queries=["PC portable gaming RTX 4060 800 euros 16 Go","Lenovo Legion LOQ RTX 4060 occasion","Asus TUF ROG RTX 4060 800 euros","HP Omen Victus RTX 4060 occasion","Acer Nitro Predator RTX 4060 800 euros","PC portable RTX 5060 promotion 800 euros","PC portable RTX 4070 occasion 800 euros","PC portable RTX 4050 16 Go promotion","site:leboncoin.fr portable RTX 4060","site:backmarket.fr RTX 4060 portable","site:fnac.com portable RTX 4060","site:ldlc.com portable RTX 4060"]
+    queries=["PC portable RTX 4060 16 Go 512 Go prix","site:leboncoin.fr/ad/ RTX 4060 portable Lenovo Asus HP","PC portable RTX 5060 16 Go prix","site:backmarket.fr RTX 4060 portable","PC portable RTX 4070 occasion 16 Go","site:fnac.com PC portable RTX 4060 5060","PC portable RTX 4050 16 Go prix","site:cdiscount.com PC portable RTX 4060 5060","Lenovo LOQ Legion RTX 4060 portable prix","site:ldlc.com RTX 4060 5060 portable","Asus TUF Acer Nitro HP Victus RTX 4060 portable","site:rakuten.com RTX 4060 portable occasion"]
     by_id={(o['name'],o.get('seller','')):o for o in old.get('offers',[])}
     rejected_urls={o.get('url') for o in old.get('offers',[]) if o.get('manual_rejection') and o.get('url')}
     logs=[]; errors=0; success=0
@@ -66,7 +70,7 @@ def main():
     # Six cycles par jour, plafond mensuel conservé.
     for _ in range(min(daily_budget, max(0, limit-count))):
         if count>=limit: break
-        engine='google_shopping' if count%3==0 else 'google'
+        engine='google_shopping' if count%2==0 else 'google'
         q=queries[count%len(queries)]
         count+=1
         print(engine,q)
@@ -87,6 +91,10 @@ def main():
             title=item.get('title','')
             url=item.get('link') or item.get('product_link') or ''
             if not title or not url.startswith('https://'): continue
+            host=(urlsplit(url).hostname or '').lower()
+            if any(host==d or host.endswith('.'+d) for d in ('youtube.com','reddit.com','facebook.com','dealabs.com','lesnumeriques.com','frandroid.com','notebookcheck.net','tomshardware.com','clubic.com')): continue
+            if re.search(r'\b(?:test|review|comparatif|guide d.achat|meilleurs pc)\b',title,re.I): continue
+            if not re.search(r'\bRTX\s*[- ]?(?:40[5-9]0|50[5-9]0)\b',title+' '+str(item.get('snippet','')),re.I): continue
             t=title+' '+str(item.get('snippet',''))+' '+str(item.get('rich_snippet',{}))+' '+str(item.get('extensions',[]))
             price=item.get('extracted_price',0)
             if not isinstance(price,(int,float)) or price<0: price=0
