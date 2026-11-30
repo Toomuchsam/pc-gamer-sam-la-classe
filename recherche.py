@@ -15,7 +15,7 @@ def classify(o):
     if (o.get('price') or 0)>800: bad.append('Hors budget')
     if not o.get('price'): missing.append('Prix inconnu')
     if not re.search(r'\b(?:portable|laptop|legion|loq|nitro|tuf|rog|omen|katana|victus|predator)\b',t,re.I): bad.append('Portable non identifié')
-    if not re.search(r'\bRTX\s*[- ]?(?:4050|4060|4070|4080|4090|5050|5060|5070|5080|5090)\b',t,re.I): bad.append('GPU cible non identifié')
+    if not re.search(r'\bRTX\s*[- ]?(?:3060|3070|3080|4050|4060|4070|4080|4090|5050|5060|5070|5080|5090)\b',t,re.I): bad.append('GPU cible non identifié')
     if re.search(r'pour pièces|hors service|écran cassé|rupture de stock|indisponible',t,re.I): bad.append('État ou stock incompatible')
     if not re.search(r'\b(?:16|24|32|48|64)\s*(?:go|gb)\b',t,re.I): missing.append('RAM à confirmer')
     if not re.search(r'512\s*(?:go|gb)|[12]\s*(?:to|tb)|1024\s*(?:go|gb)',t,re.I): missing.append('SSD à confirmer')
@@ -61,7 +61,7 @@ def main():
     usage=old.get('usage',{})
     count=usage.get('count',0) if usage.get('month')==month else 0
     limit=int(os.getenv('SERPAPI_MONTHLY_LIMIT','240'))
-    queries=["PC portable RTX 4060 16 Go 512 Go prix","site:leboncoin.fr/ad/ RTX 4060 portable Lenovo Asus HP","PC portable RTX 5060 16 Go prix","site:backmarket.fr RTX 4060 portable","PC portable RTX 4070 occasion 16 Go","site:fnac.com PC portable RTX 4060 5060","PC portable RTX 4050 16 Go prix","site:cdiscount.com PC portable RTX 4060 5060","Lenovo LOQ Legion RTX 4060 portable prix","site:ldlc.com RTX 4060 5060 portable","Asus TUF Acer Nitro HP Victus RTX 4060 portable","site:rakuten.com RTX 4060 portable occasion"]
+    queries=["PC portable gamer RTX 4060 occasion 500..800 euros","site:leboncoin.fr/ad/ PC portable gamer RTX 4060 500..800 €","PC portable gaming RTX 4050 promotion 500..800 euros","site:leboncoin.fr/ad/ PC portable RTX 3070 4060 450..800 €","PC portable gamer RTX 5060 promotion moins de 800 euros","site:rakuten.com PC portable gamer RTX 4060 500..800 €","PC portable gaming RTX 3060 3070 occasion 400..750 euros","site:easycash.fr PC portable gamer RTX 400..800 €","Lenovo LOQ Legion occasion RTX 500..800 euros","site:backmarket.fr PC portable gamer RTX 500..800 €","Asus TUF Acer Nitro HP Victus occasion RTX 500..800 euros","site:leboncoin.fr/ad/ PC portable gamer RTX 4070 600..800 €"] 
     by_id={(o['name'],o.get('seller','')):o for o in old.get('offers',[])}
     rejected_urls={o.get('url') for o in old.get('offers',[]) if o.get('manual_rejection') and o.get('url')}
     logs=[]; errors=0; success=0
@@ -76,6 +76,7 @@ def main():
         print(engine,q)
         params=dict(engine=engine,q=q,google_domain='google.fr',gl='fr',hl='fr',api_key=key)
         if engine=='google': params['num']=30
+        if engine=='google_shopping': params['tbs']='mr:1,price:1,ppr_max:800'
         try:
             with urllib.request.urlopen('https://serpapi.com/search.json?'+urllib.parse.urlencode(params),timeout=45) as response:
                 data=json.load(response)
@@ -94,7 +95,7 @@ def main():
             host=(urlsplit(url).hostname or '').lower()
             if any(host==d or host.endswith('.'+d) for d in ('youtube.com','reddit.com','facebook.com','dealabs.com','lesnumeriques.com','frandroid.com','notebookcheck.net','tomshardware.com','clubic.com')): continue
             if re.search(r'\b(?:test|review|comparatif|guide d.achat|meilleurs pc)\b',title,re.I): continue
-            if not re.search(r'\bRTX\s*[- ]?(?:40[5-9]0|50[5-9]0)\b',title+' '+str(item.get('snippet','')),re.I): continue
+            if not re.search(r'\bRTX\s*[- ]?(?:30[6-8]0|40[5-9]0|50[5-9]0)\b',title+' '+str(item.get('snippet','')),re.I): continue
             t=title+' '+str(item.get('snippet',''))+' '+str(item.get('rich_snippet',{}))+' '+str(item.get('extensions',[]))
             price=item.get('extracted_price',0)
             if not isinstance(price,(int,float)) or price<0: price=0
@@ -104,6 +105,7 @@ def main():
                 values={int(a)+int(b or c or '0')/100 for a,b,c in matches}
                 if len(values)==1 and not re.search(r'à partir de|dès |par mois|mensualité',t,re.I):
                     price=values.pop()
+            if price and price>800: continue
             if engine=='google' and re.search(r'/categorie/|/categories/|/search[/?]|/recherche[/?]',url,re.I): continue
             if re.search(r'/blog/|/support/|/manuals/|/liste/|/ck/|/test[s-]?/|\bavis\s*:',url+' '+title,re.I): continue
             if not price and page_checks<12 and re.search(r'\b(?:16|24|32)\s*(?:go|gb)\b',t,re.I) and re.search(r'512\s*(?:go|gb)|[12]\s*(?:to|tb)',t,re.I):
