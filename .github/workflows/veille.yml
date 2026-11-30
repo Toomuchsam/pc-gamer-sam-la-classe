@@ -1,4 +1,4 @@
-name: Veille Black Friday de Noelle
+name: Veille PC Gamer Sam la classe
 on:
   schedule:
     - cron: '17 */4 * * *'
@@ -8,8 +8,7 @@ on:
     paths:
       - recherche.py
       - index.html
-      - noel.png
-      - veille-chatgpt.json
+      - gaming-offres.json
       - .github/workflows/veille.yml
 
 permissions:
@@ -18,7 +17,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: veille-noelle
+  group: veille-gaming
   cancel-in-progress: false
 
 jobs:
@@ -31,7 +30,7 @@ jobs:
           python-version: '3.12'
 
       - name: Rechercher les offres
-        if: github.event_name != 'push' || contains(github.event.head_commit.message, 'V4.3')
+        if: github.event_name != 'push'
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: |
@@ -39,11 +38,11 @@ jobs:
           python recherche.py
 
       - name: Enregistrer les donnees
-        if: always() && (github.event_name != 'push' || contains(github.event.head_commit.message, 'V4.3'))
+        if: always() && github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add offres.json
+          git add gaming-auto.json
           if ! git diff --cached --quiet; then
             git commit -m 'Actualisation de la veille'
             git push
@@ -53,8 +52,8 @@ jobs:
         if: always()
         run: |
           mkdir -p _site
-          cp index.html offres.json veille-chatgpt.json _site/
-          if [ -f noel.png ]; then cp noel.png _site/; fi
+          cp index.html gaming-offres.json _site/
+          if [ -f gaming-auto.json ]; then cp gaming-auto.json _site/; else echo '{"offers":[]}' > _site/gaming-auto.json; fi
       - uses: actions/configure-pages@v5
         if: always()
       - uses: actions/upload-pages-artifact@v3
