@@ -10,7 +10,7 @@ def classify(o):
     if o.get('manual_rejection'): bad.append(o['manual_rejection'])
     if re.search(r'pixels? morts?|écran fissuré|batterie hs|sans chargeur',t,re.I): missing.append('Défaut matériel signalé')
     if re.search(r'\b(?:qwerty|qwertz)\b',t,re.I): missing.append('Clavier non AZERTY')
-    if re.search(r'\bRTX\s*[- ]?4050\b',t,re.I) and (o.get('price') or 0)>650: bad.append('RTX 4050 trop chère selon seuil de sélection')
+    if re.search(r'\bRTX\s*[- ]?4050\b',t,re.I): missing.append('Comparer avec les RTX 4060 de prix voisin, selon état et garantie')
     if re.search(r'\b8\s*(?:go|gb)\s*(?:de\s+)?(?:ram|ddr[45])',t,re.I): missing.append('RAM à augmenter')
     if (o.get('price') or 0)>800: bad.append('Hors budget')
     if not o.get('price'): missing.append('Prix inconnu')
