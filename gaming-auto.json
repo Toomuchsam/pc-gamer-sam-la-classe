@@ -23,6 +23,7 @@
       "category": "archive",
       "reasons": [
         "Hors budget",
+        "Comparer avec les RTX 4060 de prix voisin, selon état et garantie",
         "TGP, prix livré, stock, garantie et état à vérifier"
       ]
     },
@@ -135,68 +136,54 @@
         "Prix inconnu",
         "TGP, prix livré, stock, garantie et état à vérifier"
       ]
+    },
+    {
+      "name": "LOQ 15IRH8 15 6\" FHD i5-12450H 16GB/ 512GB SSD RTX4050 Win11 82XV00E7GE -? i5-12450 Processeur H",
+      "seller": "Leboncoin",
+      "price": 700.0,
+      "size": 0,
+      "condition": "À confirmer",
+      "specs": "LOQ 15IRH8 15 6\" FHD i5-12450H 16GB/ 512GB SSD RTX4050 Win11 82XV00E7GE -? i5-12450 Processeur H  {} []",
+      "verified": false,
+      "url": "https://www.google.fr/search?ibp=oshop&q=PC portable gaming RTX 4050 promotion 500..800 euros&prds=catalogid:8907649268341598720,productid:12359187277439882745,headlineOfferDocid:17287120353884107904,imageDocid:6759823948646146864,rds:PC_11626391567239691176|PROD_PC_11626391567239691176,gpcid:11626391567239691176,mid:576462913325612647,pvt:hg&hl=fr&gl=fr&udm=28",
+      "history": [
+        {
+          "date": "2026-11-30T21:23+00:00",
+          "price": 700.0
+        }
+      ],
+      "seen": "2026-11-30T21:23:50.093897+00:00",
+      "first_seen": "2026-11-30T21:23:50.093897+00:00",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSEh1NWX3O2kL91BeqjvRhXje0iISpi62YOREARVcC44cGHqlP_2v9Aw2IhJYRaaashq2xatK-f9Jo1dfd31ucrbRKGk767oJ5XwVbeC8E",
+      "origin": "google_shopping",
+      "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
+      "category": "prometteuse",
+      "reasons": [
+        "Comparer avec les RTX 4060 de prix voisin, selon état et garantie",
+        "TGP, prix livré, stock, garantie et état à vérifier"
+      ]
     }
   ],
   "usage": {
     "month": "2026-11",
-    "count": 2
+    "count": 4
   },
-  "last_attempt": "2026-11-30T19:11:56.838787+00:00",
+  "last_attempt": "2026-11-30T21:23:50.093897+00:00",
   "diagnostics": [
     {
-      "name": "PC portable Lenovo Gaming LOQ 15ARP10E 15,6` FHD 144 Hz AMD Ryzen 7 16 Go RAM 512 Go SSD Nvidia GeForce RTX 4050",
-      "category": "archive",
+      "name": "LOQ 15IRH8 15 6\" FHD i5-12450H 16GB/ 512GB SSD RTX4050 Win11 82XV00E7GE -? i5-12450 Processeur H",
+      "category": "prometteuse",
       "reasons": [
-        "Hors budget",
+        "Comparer avec les RTX 4060 de prix voisin, selon état et garantie",
         "TGP, prix livré, stock, garantie et état à vérifier"
       ]
     },
     {
-      "name": "Lenovo LOQ RTX 4060",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "TGP, prix livré, stock, garantie et état à vérifier"
-      ]
-    },
-    {
-      "name": "Ce laptop gaming Lenovo LOQ avec RTX 4060 est de ...",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "RAM à confirmer",
-        "SSD à confirmer",
-        "TGP, prix livré, stock, garantie et état à vérifier"
-      ]
-    },
-    {
-      "name": "Lenovo Loq Rtx 4060",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "TGP, prix livré, stock, garantie et état à vérifier"
-      ]
-    },
-    {
-      "name": "Ordinateurs portables Lenovo LOQ",
-      "category": "archive",
-      "reasons": [
-        "GPU cible non identifié",
-        "Prix inconnu",
-        "RAM à confirmer",
-        "SSD à confirmer",
-        "TGP, prix livré, stock, garantie et état à vérifier"
-      ]
-    },
-    {
-      "name": "Lenovo LOQ 15IAX9 RTX 4060 à vendre",
-      "category": "piste",
-      "reasons": [
-        "Prix inconnu",
-        "TGP, prix livré, stock, garantie et état à vérifier"
-      ]
+      "engine": "google",
+      "query": "site:leboncoin.fr/ad/ PC portable RTX 3070 4060 450..800 €",
+      "error": "ValueError"
     }
   ],
-  "status": "ok",
-  "updated": "2026-11-30T19:11+00:00"
+  "status": "partiel",
+  "updated": "2026-11-30T21:23+00:00"
 }
