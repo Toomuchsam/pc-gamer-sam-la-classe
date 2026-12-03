@@ -166,16 +166,16 @@
   ],
   "usage": {
     "month": "2026-12",
-    "count": 4
+    "count": 6
   },
-  "last_attempt": "2026-12-02T13:51:24.985128+00:00",
+  "last_attempt": "2026-12-03T18:08:36.465928+00:00",
   "diagnostics": [
     {
       "engine": "google",
-      "query": "site:leboncoin.fr/ad/ PC portable RTX 3070 4060 450..800 €",
+      "query": "site:rakuten.com PC portable gamer RTX 4060 500..800 €",
       "error": "ValueError"
     }
   ],
   "status": "partiel",
-  "updated": "2026-12-02T13:51+00:00"
+  "updated": "2026-12-03T18:08+00:00"
 }
