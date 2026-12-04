@@ -24,7 +24,8 @@
       "reasons": [
         "Hors budget",
         "Comparer avec les RTX 4060 de prix voisin, selon état et garantie",
-        "TGP, prix livré, stock, garantie et état à vérifier"
+        "TGP, prix livré, stock, garantie et état à vérifier",
+        "Relevé ancien"
       ]
     },
     {
@@ -42,10 +43,11 @@
       "image": "https://serpapi.com/searches/6b0dca7d68ebedbbcc85e5e1/images/vDCNOXXM7ZS8fvJIWYN_SntUT4PUurVk0_l479FLTr0.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
-        "TGP, prix livré, stock, garantie et état à vérifier"
+        "TGP, prix livré, stock, garantie et état à vérifier",
+        "Relevé ancien"
       ]
     },
     {
@@ -63,12 +65,13 @@
       "image": "https://serpapi.com/searches/6b0dca7d68ebedbbcc85e5e1/images/vDCNOXXM7ZS8fvJIWYN_Soqqq-ZXAcZraDKC2TJ_2lQ.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
         "RAM à confirmer",
         "SSD à confirmer",
-        "TGP, prix livré, stock, garantie et état à vérifier"
+        "TGP, prix livré, stock, garantie et état à vérifier",
+        "Relevé ancien"
       ]
     },
     {
@@ -86,10 +89,11 @@
       "image": "https://serpapi.com/searches/6b0dca7d68ebedbbcc85e5e1/images/vDCNOXXM7ZS8fvJIWYN_Spm-6BaxGKeHLXpi0-6M6vE.jpg",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
-        "TGP, prix livré, stock, garantie et état à vérifier"
+        "TGP, prix livré, stock, garantie et état à vérifier",
+        "Relevé ancien"
       ]
     },
     {
@@ -113,7 +117,8 @@
         "Prix inconnu",
         "RAM à confirmer",
         "SSD à confirmer",
-        "TGP, prix livré, stock, garantie et état à vérifier"
+        "TGP, prix livré, stock, garantie et état à vérifier",
+        "Relevé ancien"
       ]
     },
     {
@@ -131,10 +136,11 @@
       "image": "",
       "origin": "google",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "piste",
+      "category": "archive",
       "reasons": [
         "Prix inconnu",
-        "TGP, prix livré, stock, garantie et état à vérifier"
+        "TGP, prix livré, stock, garantie et état à vérifier",
+        "Relevé ancien"
       ]
     },
     {
@@ -157,25 +163,31 @@
       "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSEh1NWX3O2kL91BeqjvRhXje0iISpi62YOREARVcC44cGHqlP_2v9Aw2IhJYRaaashq2xatK-f9Jo1dfd31ucrbRKGk767oJ5XwVbeC8E",
       "origin": "google_shopping",
       "note": "Prix livré, stock, garantie et état à vérifier chez le vendeur.",
-      "category": "prometteuse",
+      "category": "archive",
       "reasons": [
         "Comparer avec les RTX 4060 de prix voisin, selon état et garantie",
-        "TGP, prix livré, stock, garantie et état à vérifier"
+        "TGP, prix livré, stock, garantie et état à vérifier",
+        "Relevé ancien"
       ]
     }
   ],
   "usage": {
     "month": "2026-12",
-    "count": 6
+    "count": 8
   },
-  "last_attempt": "2026-12-03T18:08:36.465928+00:00",
+  "last_attempt": "2026-12-04T10:15:38.701736+00:00",
   "diagnostics": [
     {
+      "engine": "google_shopping",
+      "query": "PC portable gaming RTX 3060 3070 occasion 400..750 euros",
+      "error": "ValueError"
+    },
+    {
       "engine": "google",
-      "query": "site:rakuten.com PC portable gamer RTX 4060 500..800 €",
+      "query": "site:easycash.fr PC portable gamer RTX 400..800 €",
       "error": "ValueError"
     }
   ],
-  "status": "partiel",
+  "status": "erreur",
   "updated": "2026-12-03T18:08+00:00"
 }
