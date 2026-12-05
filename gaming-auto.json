@@ -173,18 +173,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "count": 10
+    "count": 12
   },
-  "last_attempt": "2026-12-04T20:45:30.481247+00:00",
+  "last_attempt": "2026-12-05T07:38:52.642614+00:00",
   "diagnostics": [
     {
       "engine": "google_shopping",
-      "query": "Lenovo LOQ Legion occasion RTX 500..800 euros",
+      "query": "Asus TUF Acer Nitro HP Victus occasion RTX 500..800 euros",
       "error": "ValueError"
     },
     {
       "engine": "google",
-      "query": "site:backmarket.fr PC portable gamer RTX 500..800 €",
+      "query": "site:leboncoin.fr/ad/ PC portable gamer RTX 4070 600..800 €",
       "error": "ValueError"
     }
   ],
