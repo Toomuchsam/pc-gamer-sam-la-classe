@@ -173,18 +173,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "count": 12
+    "count": 14
   },
-  "last_attempt": "2026-12-05T07:38:52.642614+00:00",
+  "last_attempt": "2026-12-05T17:10:29.213348+00:00",
   "diagnostics": [
     {
       "engine": "google_shopping",
-      "query": "Asus TUF Acer Nitro HP Victus occasion RTX 500..800 euros",
+      "query": "PC portable gamer RTX 4060 occasion 500..800 euros",
       "error": "ValueError"
     },
     {
       "engine": "google",
-      "query": "site:leboncoin.fr/ad/ PC portable gamer RTX 4070 600..800 €",
+      "query": "site:leboncoin.fr/ad/ PC portable gamer RTX 4060 500..800 €",
       "error": "ValueError"
     }
   ],
