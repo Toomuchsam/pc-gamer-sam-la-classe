@@ -173,18 +173,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "count": 14
+    "count": 16
   },
-  "last_attempt": "2026-12-05T17:10:29.213348+00:00",
+  "last_attempt": "2026-12-06T01:40:22.128335+00:00",
   "diagnostics": [
     {
       "engine": "google_shopping",
-      "query": "PC portable gamer RTX 4060 occasion 500..800 euros",
+      "query": "PC portable gaming RTX 4050 promotion 500..800 euros",
       "error": "ValueError"
     },
     {
       "engine": "google",
-      "query": "site:leboncoin.fr/ad/ PC portable gamer RTX 4060 500..800 €",
+      "query": "site:leboncoin.fr/ad/ PC portable RTX 3070 4060 450..800 €",
       "error": "ValueError"
     }
   ],
